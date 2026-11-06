@@ -6,6 +6,11 @@ Case design files and build guide for the Tofu Dactyl split keyboard
 Overview
 -
 
+Other builds:
+
+License
+-
+
 Bill of materials (BOM):
 -
 
@@ -36,7 +41,4 @@ i. Using tenting feet of choice.
 j. RP2040 VIAL firmware:
 
 
-Other notes
-- 
-License
--
+
