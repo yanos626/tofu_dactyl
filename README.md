@@ -26,9 +26,9 @@ b. Sanding and painting [optional]
 
 c. Inserting m2 standoff mounts
 
-d. Gluing the switches 
+d. Gluing the switches [recommended]
 
-e. Soldering MCU and TRRS jacks
+e. Soldering MCU and TRRS jack
 
 f. Soldering columns and rows
 
@@ -36,9 +36,8 @@ g. Mounting the OLEDs and encoders
 
 h. Mounting the palm rests
 
-i. Using tenting feet of choice.
+i. Tenting [optional].
 
 j. RP2040 VIAL firmware:
-
 
 
