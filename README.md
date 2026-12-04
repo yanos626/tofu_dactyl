@@ -88,7 +88,7 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 
 
 ## Assembly guide (handwired)
-I went with a QMK VIAL-based wired rp2040 build. If you have your own microcontroller and handwiring process, you can go straight to downloading the STL files and skip a lot of the steps below. 
+I went with a QMK VIAL-based wired rp2040 build. If you have your own microcontroller and handwiring process, you can go straight to printing the needed parts and likely can skip a lot of the steps below. 
 
 Prior experience with handwired keyboards is recommended. If it’s your first time, these are helpful sources I always come back to:
 
