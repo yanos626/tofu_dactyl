@@ -324,21 +324,22 @@ EC11 or EC12 encoders work just fine, recommended 15-20mm in height so its not t
 1. Use the provided STL file palm rests
 2. 	(or your own 3rd party palm rests with equivalent dimensions)
 3. Mounting the rests onto the bottom plate with either:
-- regular ol' strong double sided or vhb tape
-- industrial wood glue or equivalent
-- screw mounts 
+	- regular ol' strong double sided or vhb tape
+	- industrial wood glue or equivalent
+	- screw mounts 
 
 I went with just drilling three holes under the wood palmrests and bottom plate to screw in some m2 screws. 
 
-	<img width="200" alt="z_GITHUB WIP PHOTOS_h palm rest focus" src="https://github.com/user-attachments/assets/6d06e61d-e70c-44f9-b294-99b1c093079f" />
+<img width="200" alt="z_GITHUB WIP PHOTOS_h palm rest focus" src="https://github.com/user-attachments/assets/a1fc3a73-1689-4a84-8760-f7ccffc2dd50" />
+
 
 ### i. Tenting (optional) 
 
-Since the bottom plate is just a flat rectangle, just stick any 3rd party tenting feet underneath, as long as there’s enough support for it to handle the full weight of the keyboard and your hand resting against the palm rest.
+I reckon most 3rd party tenting feet could work, as long as there's enough support to handle the full weight of **both** the keyboard and your hand resting against the palmrests.
 
-[insert_tenting feet sample pic under bottom plate]
+<img width="200" alt="z_GITHUB WIP PHOTOS_i tenting sample" src="https://github.com/user-attachments/assets/1446b42b-7ebf-491d-80f8-e0205fedd0a0" />
  
-I went with 4 total pcs of generic laptop stand feet. 2 on each side.
+I went with 4 total pcs of generic laptop stand feet you can find in amazon/aliex. 2 on each side.
 
 ## VIAL firmware (WIP)
 I’ll share my uf2 files and source code when i get the time to clean it up. But for context I mainly based my handwiring matrix and rp2040 vial firmware on the Sofle keyboard’s firmware. 
