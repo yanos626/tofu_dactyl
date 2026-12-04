@@ -321,9 +321,8 @@ I used ~15-20cm length dupont wires again, where:
 - one end = male dupont connectors this time (plugs into the switch plate's female dupont plug. Re-house all into 12p housing).
 - other end = female dupont connectors (plugs into the right-angle pin headers we soldered onto the mcu. No need to re-house into 12p housing, keep it as individual connectors).  
 
-> [!Note]
-> Use zipties or cable ties to cable manage all the combined wires.
-> Use colored heatshrink to color code wires
+> Optional tips:💡Use cable ties to cable manage all the combined wires.
+> 💡Use colored heatshrinks to color-code your wires.
 
 
 ### g. Mounting the OLEDs and encoders
