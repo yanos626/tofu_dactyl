@@ -252,7 +252,7 @@ If you need to replace a superglued switch with a new switch, you can surprising
 
 | 💡 **Tip: Test fit the mcu tray in the case** |
 | :--- |
-| Test fit the tray in the case, with plugged-in female dupont wires on the male headers. If the area feels a little tight just to plug/unplug the wires, you can gently bend the right-angle pin headers to a more ~45 degree angle with a plier. Can do this by hand too if you got grippy fingers.|
+| Test fit the tray in the case, and plug in some female dupont wires on the male headers. If the area near the wall feels a little tight for your fingers to plug/unplug the 90degree plugged wires, you can gently bend the right-angle pin headers to a more ~45 degree angle with a plier. Can do this by hand too if you got grippy fingers.|
 
 Just make sure you don’t bend the right-angle headers aggressively as it might peel off the soldered mcu pads. 
 
@@ -325,9 +325,18 @@ I used ~15-20cm length dupont wires again, where:
 	- plugs into the right-angle pin headers we soldered onto the mcu.
 	- No need to re-house into 12p housing, keep it as individual connectors).  
 
-> Optional tips:💡Use cable ties to cable manage all the combined wires.
-> 💡Use colored heatshrinks to color-code your wires.
+> 💡Tip: use colored heatshrinks to color-code your wires.
 
+
+#### 4. Test fit the wired-up switch plate on the case body. 
+
+At this point its best to do a quick test if the switch plate fits into the case with a screwed on bottom plate.
+
+<img width="200" alt="z_GITHUB WIP PHOTOS_f 6" src="https://github.com/user-attachments/assets/5188b095-fa7a-4e79-9fc0-02008c7a3493" />
+
+Check that there's no out of place wires that could bulge out the bottom plate. You may need to experiment and rearrange the wires around. The dupont wires are sturdier than it looks, you can really bend them until it holds the angle that you want.   
+
+> 💡Tip: use cable ties to cable manage all the combined wires.
 
 ### g. Mounting the OLEDs and encoders
 
