@@ -242,7 +242,9 @@ If you need to replace a superglued switch with a new switch, you can surprising
   
 **For the Trrs jack:** 
 1. Hotglue onto the 3d-printed tray.
-3. Solder 3 short dupont wires (~2cm length) to connect the trrs jack to their corresponding mcu pads. 
+3. Solder 3 short dupont wires (~2cm length) to connect the trrs jack to their corresponding mcu pads.
+	- one end of the wire: female dupont connector (plugs into the power/data/grd pin of mcu)
+	- the other end of the wire: bare stripped wire (solder this onto the trrs jack's legs)
 
 *The right angle pin headers isn’t a required step since you can just directly solder your wires onto the microcontroller. But highly recommended as a nice QOL. Plug/unplug any of your wires from the mcu without needing to resolder again.
 
