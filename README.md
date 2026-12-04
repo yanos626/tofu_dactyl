@@ -203,8 +203,7 @@ If you need to replace a superglued switch with a new switch, you can surprising
   
 **For the Trrs jack:** 
 1. Hotglue onto the 3d-printed tray.
-2. Cosmos keyboards’ docs shows a good guide: [trrs jack pins from cosmos pro geneartorsolo pic]
-3. Solder 3 short dupont wires (~2cm length) to connect the trrs jack to its corresponding mcu pad. 
+3. Solder 3 short dupont wires (~2cm length) to connect the trrs jack to their corresponding mcu pads. 
 
 *The right angle pin headers isn’t a required step since you can just directly solder your wires onto the microcontroller. But highly recommnded as a nice QOL. Plug/unplug any of your wires from the mcu without needing to resolder again.
 
