@@ -145,11 +145,10 @@ The 3D models are provided in STEP, STL, and some in DXF format. Note the STEP f
 
 	<img width="200" alt="5 - bottom plate choices alt w label" src="https://github.com/user-attachments/assets/5bfa4d8e-332f-4f9d-8337-dc2fb56e5e61" /> 
 
-	My build used the bottom plate with the shorter 6.5cm deep palm rest since i got small hands,
-but if you have longer hands go with the 8.0cm deep version as 8cm seems to be
-the standard depth for most pre-made palm rests.
-I also went with a laser cut clear acrylic plate that's 2mm thick.
-You could do 3mm thick instead if you want a heavier build. 
+	My build used the bottom plate with the 6.5cm deep palm rest since i got small hands,
+but if you have longer hands go with the 8.0cm deep version (which is also the standard
+depth for most pre-made palm rests). I also went with a laser cut clear acrylic bottom
+plate that's 2mm thick. You could do 3mm thick too if you want a heavier build. 
 
 - **Palm rest options**: 3D printable STL file included (left half and right half). Variants are:
 	- Palm rest (left and right) at 6.5cm depth
