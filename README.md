@@ -13,9 +13,9 @@ Youtube typing test with numbers and symbols, QWERTY layout:
 
 ## Overview
 
-A 3d-printed handwired split keyboard design, inspired mainly by: 
+A 3d-printed handwired split keyboard design, inspired by: 
 - mech keyboards w/ minimalist designs like the KBDfans Tofu, Qwertykeys Neo, and Qi65. 
-- split keyboards w/ curved keywells like the Glove80 and various dactyl variants.
+- split keyboards w/ curved keywell shapes like the Glove80 and various dactyl variants.
 
 Meant to be used with palm rests, but a no palm-rest version is included. Compatible with Choc v1 & Choc v2 low profile switches, and low-profile keycaps. The switch plate is mx-spaced, not choc-spaced. Rotary knobs and oled displays optional. 
 
