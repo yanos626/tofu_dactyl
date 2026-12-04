@@ -254,7 +254,7 @@ If you need to replace a superglued switch with a new switch, you can surprising
 
 | 💡 **Tip: Test fit the mcu tray in the case** |
 | :--- |
-| Test fit the tray in the case, and plug in some female dupont wires on the male headers. If the area near the wall feels a little tight for your fingers to plug/unplug the 90degree plugged wires, you can gently bend headers to a ~45 degree angle with a plier. This can be done by hand too. Just make sure you don’t bend the right-angle headers aggressively as it might peel off the soldered mcu pads. | 
+| Test fit the tray in the case, and plug in some female dupont wires on the male headers. If the area near the wall feels a little tight for your fingers to plug/unplug the 90degree plugged wires, you can use a tweezer instead to gently insert the dupont wires. Or you can bend the headers to a ~45 degree angle with a plier to get more room. Just make sure you don’t bend the right-angle headers aggressively as it might peel off the soldered mcu pads. | 
 
 ### f. Wiring the columns and rows with a detachable matrix
 
