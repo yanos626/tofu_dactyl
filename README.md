@@ -110,6 +110,12 @@ https://github.com/yanos626/tofu_dactyl/blob/main/video%20clips/Github%20-%20tdv
   
 ### a. Component selection and 3d-printing
 
+
+<img width="200" alt="5 - bottom plate choices alt w label" src="https://github.com/user-attachments/assets/5bfa4d8e-332f-4f9d-8337-dc2fb56e5e61" />
+<img width="200" alt="6 - switch plate choices" src="https://github.com/user-attachments/assets/a2e08f7f-119d-441c-a1a3-90c74a547147" />
+
+
+
 ### b. Sanding and painting (optional)
 
 The case and switch plate (left and right halves) were all printed on budget PLA filament, so layer lines are very visible. Here’s how i reduced the lines:
