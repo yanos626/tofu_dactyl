@@ -277,14 +277,16 @@ It doesn’t make the switches traditionally "hotswappable" (since we glued them
 
 #### 2. Wiring of columns and rows:
 
-- Insert your solid copper wire and diode leg into the gap. 
+- Insert the solid copper wire (for columns) and diode legs (for rows) into the open gap. 
 - Bend the silver pad back down to "clamp" the wires in place, then solder.
-- The end result wiring would look like this:
+- The resulted wiring would look like this:
+
+<img width="200" alt="PXL_20261106_184225931 PORTRAIT ORIGINAL" src="https://github.com/user-attachments/assets/164c94c9-90a7-4bbe-9374-7e4e68aa071f" />
 
 > [!Note]
 > When soldering onto the hotswap socket silver pads, just make sure not to add too much solder that it seeps into the hole where the switch legs lie in. There's enough space to not get close to the switch legs. 
 
-#### 4. Wiring the connection between matrix and mcu using a 12p dupont shell
+#### 3. Wiring the connection between matrix and mcu using a 12p dupont shell
 
 We can use cheap multi-connector dupont housing so we can group individual dupont copper wire into one mega connector.
 
