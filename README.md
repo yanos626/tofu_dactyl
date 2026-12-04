@@ -124,7 +124,7 @@ Prior experience with handwired keyboards is recommended. If it’s your first t
 
 #### 	Table of Contents:
 
-	a. Component selection and 3d-printing
+	a. Parts selection and 3d-printing
 	b. Sanding and painting (optional)
 	c. Inserting the M2 standoff mounts
 	d. Gluing the switches and how to replace them
@@ -134,7 +134,7 @@ Prior experience with handwired keyboards is recommended. If it’s your first t
 	h. Mounting the palm rests
 	i. Tenting options (optional)
 
-### a. Component selection and 3d-printing
+### a. Parts selection and 3d-printing
 
 
 <img width="200" alt="5 - bottom plate choices alt w label" src="https://github.com/user-attachments/assets/5bfa4d8e-332f-4f9d-8337-dc2fb56e5e61" /> 
