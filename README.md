@@ -162,8 +162,8 @@ I also went with a laser cut clear acrylic bottom plate that's 2mm thick. You co
 	
 	Alternatively you can use any 3rd party split palmrests you prefer as long as it matches the dimensions of the stl file. I went with a standard 65% keyboard palm rest that I cut in half with a mini handsaw.  
 
-- **OLED Cover:** DXF file provided to get this cut in clear acrylic at 1.5mm thickness. if you won’t be adding oled displays, you can cover up the switch plate using the OLED cover STL file.
-- **Accent Strip (optional):** Optional as these are purely cosmetic and has no functionality, but they add some nice contrast to the case look. These can either be:
+- **OLED cover:** DXF file provided to get this cut in clear acrylic at 1.5mm thickness. if you won’t be adding oled displays, you can cover up the switch plate using the OLED cover STL file.
+- **Accent strips (optional):** Optional as these are purely cosmetic and has no functionality, but they add some nice contrast to the case look. These can either be:
 	- 3D printed using the STL files (set to 1.5mm thickness).
 	- Or use the DXF files to have this laser-cut at an even thinner material like brass/aluminum/styrene sheet.
 	- even some colored sticker paper could work.
@@ -174,7 +174,7 @@ I also went with a laser cut clear acrylic bottom plate that's 2mm thick. You co
 The thinner the material, the more recessed the strips will look on
 the case. Used thin double sided tape to slap them on the case. 
 
-- **Switch Plate Options:**
+- **Switch plate Options:**
 	- Switch plate (left and right) without encoder
 	- Switch plate (left and right) with encoder
 
@@ -269,27 +269,40 @@ It doesn’t make the switches traditionally "hotswappable" (since we glued them
 [nsert a general guide pic of a sample diagram of what dupont wire was used and length and if its female or male]
 
 
-1. Kailh choc hotswap socket prepping
-2. Wiring of columns
-3. Wiring of rows (Insert pic of detachable matrix
-4. Wiring connection between matrix and mcu (dupont 12p housing tip here)
+#### 1. Kailh choc hotswap socket prepping
 
+- Mount the hotswap sockets onto the switches.
+- Bend the socket's silver pads upward with a tweezer. 
+ 
+#### 2. Wiring of columns and rows:
 
-Key Tips:
-Wire Gauge: Both 22–24 AWG solid-core and stranded wire work well; the matrix will hold its shape even when detached (stranded is just slightly more flexible).
-Handling: Avoid tugging too hard when removing the matrix, or you risk snapping a solder joint.
-Heat Safety: You can mount the hotswap sockets directly onto the switches before soldering. The socket's silver solder pads sit far enough away from the switch pins that your iron won't melt the switch housing.
-Step-by-Step Matrix Assembly
-Mount the hotswap sockets onto the installed switches.
-Bend the silver solder pad facing you upward: [Image: Bent hotswap pad]
-Insert your copper wire or diode leg into the gap (this build uses 22 AWG solid-core wire, though stranded works too).
-Bend the silver pad back down to clamp the wire in place, then solder: [Image: Clamped and soldered pad]
-Using a 12 in one DuPont housing shell: 
-To easily separate the switch plate from the case for maintenance without desoldering, group your wires into multi-pin DuPont housing shells:
-Switch plpate matrix: i went with a 12p housing so it can accommodate the 6 wires worth of columns, and 5 wires worth of rows. 
-OLED & Encoders: Smaller 1x4 housings.
-This leaves you with just three main plugs (matrix, OLED, encoder) to disconnect when opening the board. (Tip: You could combine everything into a single 24-pin motherboard-style plug, though larger housings are much harder to pull apart).
-Note on Wire Colors: Ignore the mismatched DuPont wire colors in the reference photos—spares were used and color-coded with heatshrink tubing instead.
+- Insert your solid copper wire and diode leg into the gap. 
+- Bend the silver pad back down to "clamp" the wires in place, then solder.
+- The end result wiring would look like this:
+
+> [!Note]
+> When soldering onto the hotswap socket silver pads, just make sure not to add too much solder that it seeps into the hole where the switch legs lie in. There's enough space to not get close to the switch legs. 
+
+#### 4. Wiring the connection between matrix and mcu using a 12p dupont shell
+
+We can use cheap multi-connector dupont housing so we can group individual dupont copper wire into one mega connector.
+
+In this case since I have 5 rows and columns on each half (total 11 individualwires), a "12p DuPont housing shell" can fit all 11 wires. 
+
+For the OLED / Encoders: I used smaller 4p dupont housing shells.
+
+In this build the endresult is me with just **three main "plugs"** between switch plate and case body: 
+- the switch plate's 12p plug
+- the OLED's plugs
+- the encoder's plug
+
+<img width="4080" height="3072" alt="PXL_20261130_143915238 PORTRAIT-2" src="https://github.com/user-attachments/assets/3ada3cfb-ed56-4f94-a0fd-75be1e2e71b8" />
+
+You can definitely experiment though and try to combine everything into a single 24p housing shell, or use alternative connectors like **JST**. I just had tons of dupont jumper wire at the time so i went with that.   
+
+> [!Note]
+> Use zipties or cable ties to cable manage all the combined wires.
+> Use colored heatshrink to color code wires
 
 
 ### g. Mounting the OLEDs and encoders
