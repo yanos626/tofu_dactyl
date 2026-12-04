@@ -291,14 +291,14 @@ In this case since I have 5 rows and columns on each half (total 11 individualwi
 
 For the OLED / Encoders: I used smaller 4p dupont housing shells.
 
-In this build the endresult is me with just **three main "plugs"** between switch plate and case body: 
+In this build the endresult is having just **three main "plugs"** between switch plate and case body: 
 - the switch plate's 12p plug
 - the OLED's plugs
 - the encoder's plug
 
-<img width="4080" height="3072" alt="PXL_20261130_143915238 PORTRAIT-2" src="https://github.com/user-attachments/assets/3ada3cfb-ed56-4f94-a0fd-75be1e2e71b8" />
+<img width="300" alt="PXL_20261130_143915238 PORTRAIT-2" src="https://github.com/user-attachments/assets/3ada3cfb-ed56-4f94-a0fd-75be1e2e71b8" />
 
-You can definitely experiment though and try to combine everything into a single 24p housing shell, or use alternative connectors like **JST**. I just had tons of dupont jumper wire at the time so i went with that.   
+You can definitely experiment and just combine everything into a single 24p housing shell, or use alternative connectors like **JST**. I just had tons of dupont wire at the time so i went with that.   
 
 > [!Note]
 > Use zipties or cable ties to cable manage all the combined wires.
