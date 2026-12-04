@@ -1,5 +1,5 @@
 # Tofu Dactyl v2 split keyboard
-3d model files and build guide for the “Tofu Dactyl” style split keyboard
+3d model files and build guide for the “Tofu Dactyl” style split ergonomic keyboard
 
 <img width="300" alt="2 - second shot - wood palm rest b  alt" src="https://github.com/user-attachments/assets/54177dd3-2097-40f0-bd69-0532c32430cb" />
 
