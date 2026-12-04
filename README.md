@@ -8,8 +8,7 @@
 
 Youtube typing test with numbers and symbols, QWERTY layout:
 
-[<img width="300" alt="Screenshot 2026-12-04 211435" src="https://github.com/user-attachments/assets/b2f50f6a-2076-4041-adfa-77fb96ba7180" />](https://www.youtube.com/shorts/IHWr49qWp8I)
-
+[<img width="300" alt="Screenshot 2026-12-04 211435" src="https://github.com/user-attachments/assets/b2f50f6a-2076-4041-adfa-77fb96ba7180" />](https://www.youtube.com/shorts/okc6gdKXII8)
 
 
 ## Overview
@@ -57,7 +56,7 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 | **Kailh 1350 hotswap sockets** | 56 pcs | Recommended, easier to solder wires onto these than soldering directly onto the switch’s pin legs. |
 | **1N4148 diodes** | 56 pcs | Through-hole version |
 | **RP2040 Type-C 16MB microcontroller** | 2 pcs | Or your preferred compatible Pro Micro MCU with a similar footprint so it fits in the tray. |
-| **Male right angle pin headers** | 48 pcs | 2.54 standard pitch, enough pieces to fill the two microcontrollers. For standard dupont wires to plug into |
+| **Male right angle pin headers** | 48 pcs | 2.54 standard pitch, enough pieces to fill the two microcontrollers. For standard dupont wires to plug into. |
 | **PJ-320A TRRS jacks** | 2 pcs | 4-pole version |
 | **TRRS cable** | 1 pc | |
 
@@ -144,7 +143,16 @@ The case and switch plate (left and right halves) were all printed on budget PLA
 
 
 ### c. Inserting m2 standoff mounts
--
+
+insert_m2 standoff screwmount pics
+
+Insert the M2 hex standoffs into all designated mounting points in the case body. On each case half, there are:
+
+    - Top: 4 mounting points for the switch plate. 
+    - Bottom: 6 mounting points for bottom plate. 
+    - Inside: 2 mounting points for the MCU tray.  
+
+If the m2 standoff doesn’t fit into the mounting holes easily, press it down very gently with a hot solder iron tip. It’ll heat up in a few seconds and will gradually slide in, melting the plastic around it, which kind of acts as the glue already too.
 
 ### d. Gluing the switches (recommended)
 -
