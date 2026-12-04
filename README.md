@@ -25,7 +25,7 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 #### Changelog: 
 
 <details>
-<summary><b>12/3/2026: v2 finished (latest)</b></summary>
+<summary>12/3/2026: v2 finished (latest)</summary>
 
 - Separated switch plate from case body for easier handwiring and doing two-tone case colors
 - Added separate accent strips
@@ -36,7 +36,7 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 </details>
 
 <details>
-<summary><b>6/14/2026: v1 finished (old)</b></summary>
+<summary>6/14/2026: v1 finished (old)</summary>
 
 - Made first version using Fusion 360 and Cosmos Generator Pro
 - Switch plate and case body are one singular 3D model; less easy to handwire in
@@ -118,12 +118,21 @@ Prior experience with handwired keyboards is recommended. If it’s your first t
 - [Program & Wire: QMK on RP2040](https://ryanis.cool/cosmos/docs/qmk-rp2040/) by Cosmos Keyboards Docs
 - Subreddit community [r/handwiredkeyboards](https://www.reddit.com/r/HandwiredKeyboards/) 
 
-
 | 💡 **"Can I CNC machine the case?"** |
 | :--- |
 | I’ve only 3D-printed my keyboard builds, so this is uncharted territory for me. Seems technically possible, but you'll likely need to adjust the model’s clearances and make sure the metal won’t short any of your wiring. I’d suggest doing CNC for the simpler parts first, like the accent strips or just the bottom plate. |
 
+Table of Contents:
 
+	a. Component selection and 3d-printing
+	b. Sanding and painting (optional)
+	c. Inserting the M2 standoff mounts
+	d. Gluing the switches and how to replace them
+	e. Soldering MCU and TRRS jack
+	f. Wiring the columns and rows (detachable)
+	g. Mounting the OLEDs and encoders
+	h. Mounting the palm rests
+	i. Tenting options (optional)
 
 ### a. Component selection and 3d-printing
 
@@ -152,7 +161,7 @@ The case and switch plate (left and right halves) were all printed on budget PLA
     - satin chrome silver for case body.
 
 
-### c. Inserting m2 standoff mounts
+### c. Inserting the m2 standoff mounts
 
 Insert the M2 hex standoffs into all designated mounting points in the case body. On each case half, there are:
 - **Top**: 4 mounting points for the switch plate.
@@ -163,7 +172,7 @@ Insert the M2 hex standoffs into all designated mounting points in the case body
 
 If the m2 standoff doesn’t fit into the mounting holes easily, press it down very gently with a hot solder iron tip. It’ll heat up in a few seconds and will gradually slide in, melting the plastic around it, which conveniently acts as the "glue" too.
 
-### d. Gluing the switches (recommended)
+### d. Gluing the switches and how to replace them
 
 Mounting your choice of choc v1 or choc v2 switches onto the switch plate without any glue is pretty snug, but if you have really tight-fit keycaps, the switches will come off easily along with the keycaps whenever you remove them. 
 		
@@ -188,7 +197,7 @@ I suggest gluing all switches to the switch plate. For each switch I applied:
 ### e. Soldering MCU and TRRS jack
 -
 
-### f. Soldering columns and rows
+### f. Wiring the columns and rows (detachable)
 -
 
 
