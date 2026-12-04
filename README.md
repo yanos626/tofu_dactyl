@@ -95,7 +95,7 @@ Meant to be used with palm rests, but a no palm-rest version is included. Compat
 | :--- | :--- | :--- |
 | **22–24 AWG solid core copper wire** | 1–2 meters | For wiring the switch columns. Could also be stranded wire but columns won't move around so solid is fine |
 | **22–24 AWG stranded DuPont wires** | ~50pcs of 15-20cm long dupont wires, pretty cheap and usually comes pre-made with various M-F, M-M, F-F options. Get in female+male pairs | For the wires that connect the switch plate matrix to the MCUs. Easier to work with stranded copper wire than solid core wire since these will bend around a lot inside the case. |
-| **DuPont 12p housing shells** | 4 pcs | easier to plug/unplug the connection between switch plate and case's mcu |
+| **DuPont 12p housing shells**  double-row (2×6) version | 4 pcs | easier to plug/unplug the connection between switch plate and case's mcu |
 | **Heat shrinks** | As needed | Optional, to help color code your wires. In my case it was yellow heat shrinks for column wires and blue heat shrinks for row wires. |
 | **M2 hex brass standoffs** | 24 pcs | 4–6mm tall |
 | **M2 screws** | 24 pcs | 6–8mm tall |
