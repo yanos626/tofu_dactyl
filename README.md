@@ -292,17 +292,27 @@ Note on Wire Colors: Ignore the mismatched DuPont wire colors in the reference p
 
 ### g. Mounting the OLEDs and encoders
 
-<img width="300" alt="Tofu Dactyl v2 Encoder test gif_12fps w compression12_freeconvert com" src="https://github.com/user-attachments/assets/d4ac3b10-4613-482e-b5ac-7f4e7d410204" />
+<img width="200" alt="z_GITHUB WIP PHOTOS_g encoder wip" src="https://github.com/user-attachments/assets/2a9a2da3-2ad6-44c4-9093-3a4ae0c4c19b" />
+<img width="200" alt="z_GITHUB WIP PHOTOS_g oled wip" src="https://github.com/user-attachments/assets/ebbd6719-f9d8-4dc6-b8cc-880c2348444f" />
 
+**Encoder:**
+EC11 or EC12 encoders work just fine, recommended 15-20mm in height so its not too short. 
+1. Bend the encoder's leg pins into a hook shape. 
+2. Solder the ends of your copper wire into said hooks.
+3. Hotglue/superglue the encoder into the designated mounting area.   
 
+<img width="200" alt="Tofu Dactyl v2 Encoder test gif_12fps w compression12_freeconvert com" src="https://github.com/user-attachments/assets/d4ac3b10-4613-482e-b5ac-7f4e7d410204" />
 
+> ⚠️ if you won't use encoders, use the non-encoder version of the switchplate STL. 
 
-I went with superglue for the ec12 encoder onto the switch plate, and hotglue for the oled displays since they’re more delicate tech. 
+**OLED display:**
+1. Solder the same right-angle male pin headers used for the mcu for the displays (optional but again highly recommended).
+2. Hotglue the oled displays into the designated mounting area.
+3. Snap the acrylic clear cover onto the switch plate. No glue needed its pretty snug. 
 
-Note: The oled display doesn’t sit exactly flush against the underside of the switch plate, and is more recessed (a point for improvement for a future version). A dxf file for the clear acrylic oled cover is provided, use 1.5mm thick  clear acrylic. Alternatively you could just buy any generic 1.5mm thick clear acrylic from your local hobby store and cut it to size since its a straightforward rectangle shape.
+	Note the oled display doesn’t sit exactly flush against the surface of the switch plate, and is more recessed. A dxf file for the clear acrylic oled cover is provided, use 1.5mm thick clear black acrylic. Alternatively you could just buy any generic 1.5mm thick clear acrylic sheet from your local hobby store and cut it to size since its a straightforward rectangle shape.
 
-[Note] if you don’t plan to add encoders, use the non-encoder version of the switch plate STL. 
-[Note] if you don’t plan to add oleds, you can 3d print the oled cover STL; use the same color as the switch plate. 
+> ⚠️ If you won't use oleds, you can 3d print the "Oled cover" STL file so it acts as the cover; use the same color filament as the switch plate's color. 
 
 
 ### h. Mounting the palm rests
