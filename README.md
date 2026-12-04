@@ -160,9 +160,7 @@ I also went with a laser cut clear acrylic bottom plate that's 2mm thick. You co
 	- Palm rest (left and right) at 6.5cm depth
 	- Palm rest (left and right) at 8.0cm depth
 	
-	Alternatively you can go with any 3rd party palmrest you can find as long as it can
-match the dimensions of the stl file sample. I went with a standard 65% keyboard palm rest
-that I cut in half with a cheap handsaw.  
+	Alternatively you can use any 3rd party palmrest as long as it matches the dimensions of the stl file. I went with a standard 65% keyboard palm rest that I cut in half with a cheap handsaw.  
 
 - **OLED Cover:** use the DXF file to have this cut in clear acrylic at 1.5mm thickness. if you won’t be adding oled displays, you can cover its area in the switch plate using the OLED cover STL file.
 - **Accent Strip (optional):** Optional as these are purely cosmetic and has no functionality, but they add some nice contrast to the case look. These can either be:
@@ -322,8 +320,8 @@ EC11 or EC12 encoders work just fine, recommended 15-20mm in height so its not t
 ### h. Mounting the palm rests
 
 1. Use the provided STL file palm rests
-2. 	(or your own 3rd party palm rests with equivalent dimensions)
-3. Mounting the rests onto the bottom plate with either:
+	- (or your own 3rd party palm rests with equivalent dimensions)
+2. Mounting the rests onto the bottom plate with either:
 	- regular ol' strong double sided or vhb tape
 	- industrial wood glue or equivalent
 	- screw mounts 
