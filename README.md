@@ -1,4 +1,5 @@
 # Tofu Dactyl v2 split keyboard
+
 3d model files and build guide for the “Tofu Dactyl” style split ergonomic keyboard
 
 <img width="300" alt="2 - second shot - wood palm rest b  alt" src="https://github.com/user-attachments/assets/54177dd3-2097-40f0-bd69-0532c32430cb" />
@@ -111,22 +112,22 @@ Prior experience with handwired keyboards is recommended. If it’s your first t
 - [Program & Wire: QMK on RP2040](https://ryanis.cool/cosmos/docs/qmk-rp2040/), Cosmos Keyboards Docs
 - Subreddit community [r/handwiredkeyboards](https://www.reddit.com/r/HandwiredKeyboards/) 
 
-Here’ a short tldr clip (1min 28sec) of how the overall build process would look and some initial test fitting:
+Here’ a short TLDR clip (1min 28sec) of how the overall build process would look like plus test fitting:
 
-[<img width="300" alt="Screenshot 2026-12-04 211120" src="https://github.com/user-attachments/assets/e4fcc5a2-7ce1-4643-84d6-c6f66e1820bb" />
+  [<img width="300" alt="Screenshot 2026-12-04 211120" src="https://github.com/user-attachments/assets/e4fcc5a2-7ce1-4643-84d6-c6f66e1820bb" />
 ](https://www.youtube.com/shorts/ww9QH3xZyIE)
 
 
 | 💡 **"Can I CNC machine the case?"** |
 | :--- |
-| I’ve only 3D-printed my keyboard builds, so this is uncharted territory. Seems technically possible, but you may need to adjust the model’s clearances and make sure the metal won’t short any of your wiring. I’d suggest doing CNC for the simpler parts first, like the accent strips or just the bottom plate. |
+| I’ve only 3D-printed my keyboard builds, so this is uncharted territory for me. Seems technically possible, but you'll likely need to adjust the model’s clearances and make sure the metal won’t short any of your wiring. I’d suggest doing CNC for the simpler parts first, like the accent strips or just the bottom plate. |
 
 
-  
+
 ### a. Component selection and 3d-printing
 
 
-<img width="200" alt="5 - bottom plate choices alt w label" src="https://github.com/user-attachments/assets/5bfa4d8e-332f-4f9d-8337-dc2fb56e5e61" />
+<img width="200" alt="5 - bottom plate choices alt w label" src="https://github.com/user-attachments/assets/5bfa4d8e-332f-4f9d-8337-dc2fb56e5e61" /> 
 <img width="200" alt="6 - switch plate choices" src="https://github.com/user-attachments/assets/a2e08f7f-119d-441c-a1a3-90c74a547147" />
 
 
@@ -136,7 +137,6 @@ Here’ a short tldr clip (1min 28sec) of how the overall build process would lo
 The case and switch plate (left and right halves) were all printed on budget PLA filament, so layer lines are very visible. Here’s how i reduced the lines:
 
 <img width="200" alt="13 - case sandpainting work" src="https://github.com/user-attachments/assets/3c4b6426-03ae-45f6-860e-dd5e8aff824c" />
-
 <img width="200" alt="15 - case sandpainting work - strips stuff" src="https://github.com/user-attachments/assets/12e38f7f-17ba-4bf6-a647-2b9e378214eb" />
 
 1. Sanded the case surfaces gradually with:
@@ -153,18 +153,36 @@ The case and switch plate (left and right halves) were all printed on budget PLA
 
 ### c. Inserting m2 standoff mounts
 
-insert_m2 standoff screwmount pics
-
 Insert the M2 hex standoffs into all designated mounting points in the case body. On each case half, there are:
+- **Top**: 4 mounting points for the switch plate.
+- **Bottom**: 6 mounting points for bottom plate.
+- **Inside**: 2 mounting points for the MCU tray.  
 
-    - Top: 4 mounting points for the switch plate. 
-    - Bottom: 6 mounting points for bottom plate. 
-    - Inside: 2 mounting points for the MCU tray.  
+  <img width="200" alt="z_GITHUB WIP PHOTOS_c standoffs" src="https://github.com/user-attachments/assets/21d06a43-6e8b-4a47-ac8e-0f794472f2b0" />
 
-If the m2 standoff doesn’t fit into the mounting holes easily, press it down very gently with a hot solder iron tip. It’ll heat up in a few seconds and will gradually slide in, melting the plastic around it, which kind of acts as the glue already too.
+If the m2 standoff doesn’t fit into the mounting holes easily, press it down very gently with a hot solder iron tip. It’ll heat up in a few seconds and will gradually slide in, melting the plastic around it, which conveniently acts as the "glue" too.
 
 ### d. Gluing the switches (recommended)
--
+
+Mounting your choice of choc v1 or choc v2 switches onto the switch plate without any glue is pretty snug, but if you have really tight-fit keycaps, the switches will come off easily along with the keycaps whenever you remove them. 
+		
+I suggest gluing all switches to the switch plate. For each switch I applied:
+- a very small dab of superglue on just the **2** of the 4 sides of each switch.
+- glue the two sides of the switch that are bare, not the sides with the top-housing's clips. 
+
+  <img width="200" alt="z_GITHUB WIP PHOTOS_d gluing switches" src="https://github.com/user-attachments/assets/229b9036-bc72-4ea4-9477-c7ca119a8f26" />
+
+
+| 💡 **“How to replace a superglued switch?”** |
+| :--- |
+| If you need to replace a superglued switch with a new switch, you can surprisingly pop it out from the switch plate with some ease using the tip of a screwdriver and a hammer. 
+1. Set the switch plate upside down.
+2. Put the tip of the screwdriver on the butt of the switch.
+3. Place one hand on screwdriver’s handle, and other hand on hammer.
+4. Give the screwdriver’s handle/butt a quick thump with the hammer. The downward force should immediately pop the old switch's glued sides right off. A very janky process to "hotswap" a switch, plus you'll need to repeat this for 50+ switches, but it does work. Sample photos from an old build: |
+
+  <img width="200" alt="z_GITHUB WIP PHOTOS_d gluing switches_screwdriver sample" src="https://github.com/user-attachments/assets/e8232727-7a73-47f9-be53-8254a1cf217a" />
+
 
 ### e. Soldering MCU and TRRS jack
 -
