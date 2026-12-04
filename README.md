@@ -9,8 +9,8 @@
 ## Overview
 
 A 3d-printed handwired split keyboard case design, inspired mainly by: 
-- mechanical keyboards with minimalist designs like the KBDfans Tofu, Qwertykeys Neo, and Qi65. 
-- split keyboards with curved keywells like the Glove80, Kinesis Advantage, and various dactyl variants.
+- mech keyboards w/ minimalist designs like the KBDfans Tofu, Qwertykeys Neo, and Qi65. 
+- split keyboards w/ curved keywells like the Glove80 and various dactyl variants.
 
 Meant to be used with palm rests, but a no palm-rest version is included. Compatible with Choc v1 & Choc v2 low profile switches, and low-profile keycaps. The switch plate is mx-spaced, not choc-spaced. Rotary knobs and oled displays optional. 
 
@@ -68,19 +68,20 @@ https://github.com/yanos626/tofu_dactyl/blob/main/video%20clips/Github%20-%20tdv
 
 ### b. Sanding and painting (optional)
 
+The case and switch plate (left and right halves) were all printed on budget PLA filament, so layer lines are very visible. Here’s how i reduced the lines:
+
 <img width="200" alt="13 - case sandpainting work" src="https://github.com/user-attachments/assets/3c4b6426-03ae-45f6-860e-dd5e8aff824c" />
 
 <img width="200" alt="15 - case sandpainting work - strips stuff" src="https://github.com/user-attachments/assets/12e38f7f-17ba-4bf6-a647-2b9e378214eb" />
 
-The case and switch plate (left and right halves) were all printed on budget PLA filament, so layer lines are very visible. Here’s how i reduced the lines:
 1. Sanded the case surfaces gradually with:
-- 200 → 600 → 1500 → 8000 grit.
+    - 200 → 600 → 1500 → 8000 grit.
 3. Spraypainted the case with primer (matte black). 
 4. Looked for surface imperfections. If so, repeat sanding until satisfied. 
 5. Painted case body again with primer (gloss black). 
 6. Painted over the primer with these chosen colors, applied with an airbrush:
-- matte dark green for switch plate.
-- satin chrome silver for case body.
+    - matte dark green for switch plate.
+    - satin chrome silver for case body.
 
 
 ### c. Inserting m2 standoff mounts
