@@ -129,7 +129,7 @@ Prior experience with handwired keyboards is recommended. If it’s your first t
 	c. Inserting the M2 standoff mounts
 	d. Gluing the switches and how to replace them
 	e. Soldering MCU and TRRS jack
-	f. Wiring the columns and rows (detachable)
+	f. Wiring the columns and rows, with detachable matrix
 	g. Mounting the OLEDs and encoders
 	h. Mounting the palm rests
 	i. Tenting options (optional)
@@ -218,7 +218,8 @@ If you need to replace a superglued switch with a new switch, you can surprising
 
 Just make sure you don’t bend the right-angle headers aggressively as it might peel off the soldered mcu pads. 
 
-### f. Wiring the columns and rows (detachable)
+### f. Wiring the columns and rows, with detachable matrix
+
 -
 
 
