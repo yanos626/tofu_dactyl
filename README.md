@@ -68,11 +68,11 @@ https://github.com/yanos626/tofu_dactyl/blob/main/video%20clips/Github%20-%20tdv
 
 ### b. Sanding and painting (optional)
 
-[insert_case_wip sanding painting filling pics]
+<img width="200" alt="13 - case sandpainting work" src="https://github.com/user-attachments/assets/3c4b6426-03ae-45f6-860e-dd5e8aff824c" />
 
-The case and switch plate (left and right halves) were all printed on budget PLA, so layer lines are very visible. 
+<img width="200" alt="15 - case sandpainting work - strips stuff" src="https://github.com/user-attachments/assets/12e38f7f-17ba-4bf6-a647-2b9e378214eb" />
 
-An optional step but here’s how i reduced the lines:
+The case and switch plate (left and right halves) were all printed on budget PLA filament, so layer lines are very visible. Here’s how i reduced the lines:
 1. Sanded the case surfaces gradually with:
 - 200 → 600 → 1500 → 8000 grit.
 3. Spraypainted the case with primer (matte black). 
