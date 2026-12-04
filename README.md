@@ -6,7 +6,6 @@
 
 <img width="300" alt="1 - Cover shot 3parter a - no title" src="https://github.com/user-attachments/assets/6dbe602c-1ac4-4ca7-bc72-b08c73bbaa33" />
 
-
 Youtube typing test with numbers and symbols, QWERTY layout:
 
 [<img width="300" alt="Screenshot 2026-12-04 211435" src="https://github.com/user-attachments/assets/b2f50f6a-2076-4041-adfa-77fb96ba7180" />](https://www.youtube.com/shorts/okc6gdKXII8)
@@ -138,16 +137,19 @@ Prior experience with handwired keyboards is recommended. If it’s your first t
 
 The 3D models are provided in STEP, STL, and some in DXF format. Note the STEP file shows only the left-side parts, but you’ll just need to mirror all of them in your CAD software to generate the right-sided parts.
 
-<img width="200" alt="5 - bottom plate choices alt w label" src="https://github.com/user-attachments/assets/5bfa4d8e-332f-4f9d-8337-dc2fb56e5e61" /> 
-<img width="200" alt="6 - switch plate choices" src="https://github.com/user-attachments/assets/a2e08f7f-119d-441c-a1a3-90c74a547147" />
-
 #### Some part options:
 - **Bottom Plate options:** Can be 3D printed using the provided STL files (left and right halves), or have it laser-cut using the DXF file. Bottom plate has 3 variants:
 	- bottom plate (left and right) w/ no palm rest
 	- bottom plate (left and right) w/ 6.5cm depth palm rest
 	- bottom plate (left and right) w/ 8.0cm depth palm rest 
 
-My build used the bottom plate with the shorter 6.5cm deep palm rest since i got small hands, but if you have longer hands go with the 8.0cm deep version as 8cm seems to be the standard depth for most pre-made palm rests. I also went with a laser cut clear acrylic plate that's 2mm thick. You could do 3mm thick instead if you want a heavier build. 
+	<img width="200" alt="5 - bottom plate choices alt w label" src="https://github.com/user-attachments/assets/5bfa4d8e-332f-4f9d-8337-dc2fb56e5e61" /> 
+
+	My build used the bottom plate with the shorter 6.5cm deep palm rest since i got small hands,
+but if you have longer hands go with the 8.0cm deep version as 8cm seems to be
+the standard depth for most pre-made palm rests.
+I also went with a laser cut clear acrylic plate that's 2mm thick.
+You could do 3mm thick instead if you want a heavier build. 
 
 - **Palm rest options**: 3D printable STL file included (left half and right half). Variants are:
 	- Palm rest (left and right) at 6.5cm depth
@@ -165,9 +167,9 @@ My build used a 0.5mm thick styrene sheet i cut to shape. The thinner the materi
 
 - **Switch Plate Options:**
 	- Switch plate (left and right) without encoder
-	- Switch plate (left and right) with encoder 
+	- Switch plate (left and right) with encoder
 
-		[INSERT_2_switch_plates_comparison photo]
+<img width="200" alt="6 - switch plate choices" src="https://github.com/user-attachments/assets/a2e08f7f-119d-441c-a1a3-90c74a547147" />
 
 ### b. Sanding and painting (optional)
 
