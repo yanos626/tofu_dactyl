@@ -321,16 +321,16 @@ EC11 or EC12 encoders work just fine, recommended 15-20mm in height so its not t
 
 ### h. Mounting the palm rests
 
-I went with generic wood palm rests i bought that’s meant for normal 65% mechanical keyboards. Which i then cut in half with a mini-saw you can get for $3 at your local hardware. 
+1. Use the provided STL file palm rests
+2. 	(or your own 3rd party palm rests with equivalent dimensions)
+3. Mounting the rests onto the bottom plate with either:
+- regular ol' strong double sided or vhb tape
+- industrial wood glue or equivalent
+- screw mounts 
 
-[insert_palm rest focus and screws underneath]
+I went with just drilling three holes under the wood palmrests and bottom plate to screw in some m2 screws. 
 
-I included the STL file of the palm rest so you have an idea of its dimensions. You can always just print the said STL file, or experiment with your own palm rest as long as it has similar dimensions so it matches the case. I’ve seen some make use of faux leather sheets on top of 3d printed rests; adding of weights inside, or using gel cushion palm rests, etc.
-
-As for mounting the palm rests onto the bottom plate, I drilled some m2 sized holes underneath the wood and screwed them on. But I recon any strong glue or thin 3M tape will do.
-
-
-
+	<img width="200" alt="z_GITHUB WIP PHOTOS_h palm rest focus" src="https://github.com/user-attachments/assets/6d06e61d-e70c-44f9-b294-99b1c093079f" />
 
 ### i. Tenting (optional) 
 
