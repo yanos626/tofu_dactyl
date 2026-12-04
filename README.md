@@ -122,7 +122,7 @@ Prior experience with handwired keyboards is recommended. If it’s your first t
 | :--- |
 | I’ve only 3D-printed my keyboard builds, so this is uncharted territory for me. Seems technically possible, but you'll likely need to adjust the model’s clearances and make sure the metal won’t short any of your wiring. I’d suggest doing CNC for the simpler parts first, like the accent strips or just the bottom plate. |
 
-Table of Contents:
+#### 	Table of Contents:
 
 	a. Component selection and 3d-printing
 	b. Sanding and painting (optional)
