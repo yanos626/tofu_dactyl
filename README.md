@@ -318,8 +318,12 @@ Finally repeat the same 12p housing process, but for the MCU side this time:
 <img width="200" alt="z_GITHUB WIP PHOTOS_f 4" src="https://github.com/user-attachments/assets/b02cb872-a0c9-436d-82ad-216bf77f8379" />
 
 I used ~15-20cm length dupont wires again, where:
-- one end = male dupont connectors this time (plugs into the switch plate's female dupont plug. Re-house all into a 12p housing shell).
-- other end = female dupont connectors (plugs into the right-angle pin headers we soldered onto the mcu. No need to re-house into 12p housing, keep it as individual connectors).  
+- one end = male dupont connectors this time
+	- this plugs into the switch plate's female dupont plug. Re
+	- house all into a 12p housing shell.
+- other end = female dupont connectors
+	- plugs into the right-angle pin headers we soldered onto the mcu.
+	- No need to re-house into 12p housing, keep it as individual connectors).  
 
 > Optional tips:💡Use cable ties to cable manage all the combined wires.
 > 💡Use colored heatshrinks to color-code your wires.
