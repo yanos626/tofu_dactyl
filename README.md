@@ -180,22 +180,43 @@ I suggest gluing all switches to the switch plate. For each switch I applied:
 - a very small dab of superglue on just the **2** of the 4 sides of each switch.
 - glue the two sides of the switch that are bare, not the sides with the top-housing's clips. 
 
-  <img width="200" alt="z_GITHUB WIP PHOTOS_d gluing switches" src="https://github.com/user-attachments/assets/229b9036-bc72-4ea4-9477-c7ca119a8f26" />
-
+<img width="200" alt="z_GITHUB WIP PHOTOS_d gluing switches" src="https://github.com/user-attachments/assets/229b9036-bc72-4ea4-9477-c7ca119a8f26" />
+<img width="200" alt="z_GITHUB WIP PHOTOS_d gluing switches_screwdriver sample" src="https://github.com/user-attachments/assets/daf121a7-b17b-4fd9-81aa-62c7a2cfeb7b" />
 
 | 💡 **“How to replace a superglued switch?”** |
 | :--- |
-| If you need to replace a superglued switch with a new switch, you can surprisingly pop it out from the switch plate with some ease using the tip of a screwdriver and a hammer. 
-1. Set the switch plate upside down.
-2. Put the tip of the screwdriver on the butt of the switch.
-3. Place one hand on screwdriver’s handle, and other hand on hammer.
-4. Give the screwdriver’s handle/butt a quick thump with the hammer. The downward force should immediately pop the old switch's glued sides right off. A very janky process to "hotswap" a switch, plus you'll need to repeat this for 50+ switches, but it does work. Sample photos from an old build: |
-
-  <img width="200" alt="z_GITHUB WIP PHOTOS_d gluing switches_screwdriver sample" src="https://github.com/user-attachments/assets/e8232727-7a73-47f9-be53-8254a1cf217a" />
+If you need to replace a superglued switch with a new switch, you can surprisingly pop it out from the switch plate with some ease using the tip of a screwdriver and a hammer. 
+	1. Set the switch plate upside down.
+	2. Put the tip of the screwdriver on the butt of the switch.
+	3. Place one hand on screwdriver’s handle, and other hand on hammer.
+	4. Give the screwdriver’s handle/butt a quick thump with the hammer. 
+	
+	The downward force should immediately pop the old switch's glued sides right off. 
+	A very janky process to "hotswap" a switch, plus you'll need to repeat this for 50+ switches, but it does work. See sample photos above from an old build.  
 
 
 ### e. Soldering MCU and TRRS jack
--
+
+**For the MCU:**
+1. Solder right angle male pin headers to each of the mcu's pads.
+2. Hotglue onto the 3d-printed tray.
+  
+**For the Trrs jack:** 
+1. Hotglue onto the 3d-printed tray.
+2. Cosmos keyboards’ docs shows a good guide: [trrs jack pins from cosmos pro geneartorsolo pic]
+3. Solder 3 short dupont wires (~2cm length) to connect the trrs jack to its corresponding mcu pad. 
+
+*The right angle pin headers isn’t a required step since you can just directly solder your wires onto the microcontroller. But highly recommnded as a nice QOL. Plug/unplug any of your wires from the mcu without needing to resolder again.
+
+<img width="200" alt="z_GITHUB WIP PHOTOS_e mcu tray prep 1" src="https://github.com/user-attachments/assets/8c8f62ec-4e0f-4966-a22e-b0dfbd785fd7" />
+<img width="200" alt="z_GITHUB WIP PHOTOS_e mcu tray prep 2" src="https://github.com/user-attachments/assets/fb9c21da-ad6b-4aba-a2d1-c49c4a79a79b" />
+<img width="200" alt="z_GITHUB WIP PHOTOS_e mcu tray prep 3" src="https://github.com/user-attachments/assets/1ba1eb50-ad92-4058-9393-cfa6b95fd048" />
+
+| 💡 **Tip: Test fit the mcu tray in the case** |
+| :--- |
+| Test fit the tray in the case, with plugged-in female dupont wires on the male headers. If the area feels a little tight just to plug/unplug the wires, you can gently bend the right-angle pin headers to a more ~45 degree angle with a plier. Can do this by hand too if you got grippy fingers.|
+
+Just make sure you don’t bend the right-angle headers aggressively as it might peel off the soldered mcu pads. 
 
 ### f. Wiring the columns and rows (detachable)
 -
