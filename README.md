@@ -298,10 +298,16 @@ It doesn’t make the switches traditionally "hotswappable" (since we glued them
 
 <img width="200" alt="z_GITHUB WIP PHOTOS_f 2" src="https://github.com/user-attachments/assets/40d91d4a-6d7c-46f2-85b8-1ee34defee91" />
 
-- Then on the other end of all those wires with the female connectors, remove its 1p dupont housing.
-- Then re-house them instead to a 12p dupont housing shell, specifically the double-row (2×6) version. 
+- Then on the other end of these wires are the female dupont connectors:
+	- Remove them from their 1p dupont shell by bending the plastic clamp upward w/ a thin tweezer or x-acto knife.
+	- This will reveal the bare silver connector of the wire.
+- Then re-house all of these bare silver connectors to a 12p dupont housing shell.
+	- specifically use the double-row (2×6) shell version.
+	- it plugs in pretty easily, and you can take any connector out again by bending the clamp anytime.  
+	- Note: 1 of the 12 housings will be empty since we have only 11 wires. 
 
 <img width="200" alt="z_GITHUB WIP PHOTOS_f 3" src="https://github.com/user-attachments/assets/5eeedcf8-dba8-46ac-a659-6db2970f2dbe" />
+
 
 For the OLED / Encoders: I used smaller 4p dupont housing shells.
 
