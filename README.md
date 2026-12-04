@@ -145,12 +145,16 @@ The 3D models are provided in STEP, STL, and some in DXF format. Note the STEP f
 	- bottom plate (left and right) w/ 6.5cm depth palm rest
 	- bottom plate (left and right) w/ 8.0cm depth palm rest 
 
-	<img width="200" alt="5 - bottom plate choices alt w label" src="https://github.com/user-attachments/assets/5bfa4d8e-332f-4f9d-8337-dc2fb56e5e61" /> 
+<img width="200" alt="5 - bottom plate choices alt w label" src="https://github.com/user-attachments/assets/5bfa4d8e-332f-4f9d-8337-dc2fb56e5e61" />
+<img width="200" alt="17 - rest vs no rest" src="https://github.com/user-attachments/assets/3b671f4a-19a3-4561-8df2-d062de165020" />
 
-	My build used the bottom plate with the 6.5cm deep palm rest since i got small hands,
-but if you have longer hands go with the 8.0cm deep version (which is also the standard
-depth for most pre-made palm rests). I also went with a laser cut clear acrylic bottom
-plate that's 2mm thick. You could do 3mm thick if you want a heavier-feeling build. 
+My build used the bottom plate w/ the 6.5cm deep palm rest since i got small hands, but if you have longer hands go with the 8.0cm deep version, which is also the standard depth for most pre-made palm rests. 
+
+I also went with a laser cut clear acrylic bottom plate that's 2mm thick. You could do 3mm thick if you want a heavier-feeling build. 
+
+
+> [!Note]
+> If using the no-palmrest version, note the case's front lip might rub against your hand, especially when you reach for the toprow and you don't hover-type as much, or got small hands like me (see comparison pic above). 
 
 - **Palm rest options**: 3D printable STL file included (left half and right half). Variants are:
 	- Palm rest (left and right) at 6.5cm depth
@@ -325,9 +329,7 @@ I included the STL file of the palm rest so you have an idea of its dimensions. 
 
 As for mounting the palm rests onto the bottom plate, I drilled some m2 sized holes underneath the wood and screwed them on. But I recon any strong glue or thin 3M tape will do.
 
-[insert_your disclaimer on the no palm rests might rub against hands]
 
-:explanation:
 
 
 ### i. Tenting (optional) 
