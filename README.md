@@ -286,20 +286,20 @@ It doesn’t make the switches traditionally "hotswappable" (since we glued them
 > [!Note]
 > When soldering onto the hotswap socket silver pads, just make sure not to add too much solder that it seeps into the hole where the switch legs lie in. There's enough space to not get close to the switch legs. 
 
-#### 3. Wiring the connection between switch matrix and mcu using a 12p dupont shell
+#### 3. Wiring the connection between switch matrix and mcu using 12p dupont housings:
 
-- Prep the dupont stranded wires for the columns and rows. Length of each wire at ~15-20cm so we have some allowance.
-  - one end of the wire = male dupont connector
-  - other end of the wire = bare stripped wire
-- Solder the bare strip-end of the wire to all columns and rows
-	- 6 columns (the yellow wires) and 5 rows (the blue wires) in my case:
+- Prep multiple ~15-20cm length dupont stranded wires to connect to our columns and rows in the switch plate.
+  - one end of the wire = female dupont connector.
+  - other end of the wire = bare stripped wire.
+- Solder the bare strip-end of the wires to all columns and rows in the switch plate.
+	- In my case its total 11 wires = 6 columns (the yellow-colored wires) and 5 rows (the blue-colored wires):
 
 <img width="200" alt="z_GITHUB WIP PHOTOS_f 2" src="https://github.com/user-attachments/assets/40d91d4a-6d7c-46f2-85b8-1ee34defee91" />
 
-- Then Remove the dupont shell from each individual male dupont connector on the ether end of, and re-house them instead to the 12p dupont shell. Only 1 of the 12 housings will be empty since its only a total of 11 wires.
+- Then on the other end of all those wires with the female connectors, remove its 1p dupont housing.
+- Then re-house them instead to a 12p dupont housing shell. Only 1 of the 12 housings will be empty since its only a total of 11 wires.
 
 <img width="200" alt="z_GITHUB WIP PHOTOS_f 3" src="https://github.com/user-attachments/assets/5eeedcf8-dba8-46ac-a659-6db2970f2dbe" />
-
 
 For the OLED / Encoders: I used smaller 4p dupont housing shells.
 
@@ -311,6 +311,15 @@ In this build the endresult is having just **three main "plugs"** between switch
 <img width="300" alt="PXL_20261130_143915238 PORTRAIT-2" src="https://github.com/user-attachments/assets/3ada3cfb-ed56-4f94-a0fd-75be1e2e71b8" />
 
 You can definitely experiment and just combine everything into a single 24p housing shell, or use alternative connectors like **JST**. I just had tons of dupont wire at the time so i went with that.   
+
+Finally repeat the same 12p housing process, but for the MCU side this time:
+
+<img width="4080" height="3072" alt="z_GITHUB WIP PHOTOS_f 5" src="https://github.com/user-attachments/assets/a96768f3-df4f-4ada-893c-b62a246d732a" />
+<img width="4080" height="3072" alt="z_GITHUB WIP PHOTOS_f 4" src="https://github.com/user-attachments/assets/b02cb872-a0c9-436d-82ad-216bf77f8379" />
+
+I used ~15-20cm length dupont wires again, where:
+- one end = male dupont connectors this time (plugs into the switch plate's female dupont plug).
+- other end = female dupont connectors (plugs into mcu right-angle pin headers).  
 
 > [!Note]
 > Use zipties or cable ties to cable manage all the combined wires.
