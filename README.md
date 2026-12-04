@@ -262,9 +262,9 @@ Usually handwired builds solder the copper wire & diodes directly to the switch'
 
 It doesn’t make the switches traditionally "hotswappable" (since we glued them to the plate in the earlier step), but soldering onto the sockets will:
 - make handwiring the matrix way easier since we have a larger surface area to solder onto.
-- create a “detachable matrix” that will allow us to:
+- create a “detachable switch matrix” that will allow us to:
 	- reuse the wiring in other builds with a similar layout, or
-	- replace the switches and/or switch plate easily without having to resolder the matrix again. 
+	- replace the switches and/or switch plate easily without having to resolder the wiring matrix again. 
 
 <img width="200" height="250" alt="Tofu Dactyl v2 Detachable matrix clip_12fps compression 18" src="https://github.com/user-attachments/assets/b22bff9a-bf21-4119-9ab5-a3366baff884" />
 
@@ -286,11 +286,20 @@ It doesn’t make the switches traditionally "hotswappable" (since we glued them
 > [!Note]
 > When soldering onto the hotswap socket silver pads, just make sure not to add too much solder that it seeps into the hole where the switch legs lie in. There's enough space to not get close to the switch legs. 
 
-#### 3. Wiring the connection between matrix and mcu using a 12p dupont shell
+#### 3. Wiring the connection between switch matrix and mcu using a 12p dupont shell
 
-We can use cheap multi-connector dupont housing so we can group individual dupont copper wire into one mega connector.
+- Prep the dupont stranded wires for the columns and rows. Length of each wire at ~15-20cm so we have some allowance.
+  - one end of the wire = male dupont connector
+  - other end of the wire = bare stripped wire
+- Solder the bare strip-end of the wire to all columns and rows
+	- 6 columns (the yellow wires) and 5 rows (the blue wires) in my case:
 
-In this case since I have 5 rows and columns on each half (total 11 individualwires), a "12p DuPont housing shell" can fit all 11 wires. 
+<img width="200" alt="z_GITHUB WIP PHOTOS_f 2" src="https://github.com/user-attachments/assets/40d91d4a-6d7c-46f2-85b8-1ee34defee91" />
+
+- Then Remove the dupont shell from each individual male dupont connector on the ether end of, and re-house them instead to the 12p dupont shell. Only 1 of the 12 housings will be empty since its only a total of 11 wires.
+
+<img width="200" alt="z_GITHUB WIP PHOTOS_f 3" src="https://github.com/user-attachments/assets/5eeedcf8-dba8-46ac-a659-6db2970f2dbe" />
+
 
 For the OLED / Encoders: I used smaller 4p dupont housing shells.
 
