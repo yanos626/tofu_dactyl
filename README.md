@@ -155,7 +155,9 @@ You could do 3mm thick instead if you want a heavier build.
 	- Palm rest (left and right) at 6.5cm depth
 	- Palm rest (left and right) at 8.0cm depth
 	
-Alternatively you can go with any 3rd party palmrest you can find as long as it can match the dimensions of the case halves. I went with a standard 65% keyboard palm rest that I cut in half with a cheap handsaw.  
+	Alternatively you can go with any 3rd party palmrest you can find as long as it can
+match the dimensions of the case halves. I went with a standard 65% keyboard palm rest
+that I cut in half with a cheap handsaw.  
 
 - **OLED Cover:** use the DXF file to have this cut in clear acrylic at 1.5mm thickness. if you won’t be adding oled displays, you can cover its area in the switch plate using the OLED cover STL file.
 - **Accent Strip (optional):** Optional as these are purely cosmetic and has no functionality, but they add some nice contrast to the case look. These can either be:
@@ -163,7 +165,9 @@ Alternatively you can go with any 3rd party palmrest you can find as long as it 
 	- Or use the DXF files to have this laser-cut at an even thinner material like brass/aluminum/styrene sheet.
 	- even some colored sticker paper could work. 
 
-My build used a 0.5mm thick styrene sheet i cut to shape. The thinner the material, the more recessed the strips will look on the case. Used thin double sided tape to slap them on the case. 
+	My build used a 0.5mm thick styrene sheet i cut to shape.
+The thinner the material, the more recessed the strips will look on
+the case. Used thin double sided tape to slap them on the case. 
 
 - **Switch Plate Options:**
 	- Switch plate (left and right) without encoder
