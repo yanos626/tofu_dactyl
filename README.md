@@ -47,7 +47,8 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 
 ## Bill of materials:
 
-#### Core Electronics & Switches
+<details>
+<summary><b>📋 Core electronics & switches 📋</b></summary>
 
 | Component | Quantity | Notes / Specifications |
 | :--- | :--- | :--- |
@@ -60,7 +61,10 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 | **PJ-320A TRRS jacks** | 2 pcs | 4-pole version |
 | **TRRS cable** | 1 pc | |
 
-#### Optional Oleds and Rotary Encoders
+</details>
+
+<details>
+<summary><b>📋 [Optional] oled displays & rotary encoders 📋</b></summary>
 
 | Component | Quantity | Notes / Specifications |
 | :--- | :--- | :--- |
@@ -68,8 +72,10 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 | **Rotary knobs** | 2 pcs | recommended size approx. 16x16x11mm |
 | **0.91" OLED displays** | 2 pcs | Optional; I2C screens (left and right halves) |
 
+</details>
 
-#### 3D Printed Parts
+<details>
+<summary><b>📋 3D printed parts 📋</b></summary>
 
 | Component | Quantity | Notes / Specifications |
 | :--- | :--- | :--- |
@@ -78,7 +84,10 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 | **MCU & TRRS trays** | 1 pair | Left + right, 3D printed |
 | **Split palm rests** | 1 pair | Left + right, 3D printed or can use 3rd party like wood rests, faux leather etc., as long as similar dimensions with case. |
 
-#### Handwiring & Mounting Hardware
+</details>
+
+<details>
+<summary><b>📋 Handwiring & mounting hardware 📋</b></summary>
 
 | Component | Quantity | Notes / Specifications |
 | :--- | :--- | :--- |
@@ -91,7 +100,7 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 | **Rubber bumper feet** | 8–10 pcs | |
 | **Tenting feet** | 1 pair | Optional, generic adhesive laptop stand feet work fine. |
 
-
+</details>
 
 ## Assembly guide (handwired)
 I went with a QMK VIAL-based wired rp2040 build. If you have your own microcontroller and handwiring process, you can go straight to printing the needed parts and likely can skip a lot of the steps below. 
