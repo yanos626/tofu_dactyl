@@ -17,9 +17,11 @@ A 3d-printed handwired split keyboard design, inspired by:
 - mech keyboards w/ minimalist designs like the KBDfans Tofu, Qwertykeys Neo, and Qi65. 
 - split keyboards w/ curved keywell shapes like the Glove80 and various dactyl variants.
 
-Meant to be used with palm rests, but a no palm-rest version is included. Compatible with Choc v1 & Choc v2 low profile switches, and low-profile keycaps. The switch plate is mx-spaced, not choc-spaced. Rotary knobs and oled displays optional. 
+Meant to be used with palm rests, but a no palm-rest version is included. Compatible with low-profile Choc v1 & Choc v2 switches, and low-profile keycaps. The switch plate is mx-spaced. Rotary knobs and oled displays optional. 
 
-Not compatible with mx switches since any tall mx keycaps will collide with each other on the aggressively curved switch plate. 
+> [!Note]
+> Not compatible with standard MX switches, since any tall MX keycaps will collide with each other on the aggressively curved switch plate.
+
 
 #### Changelog: 
 
@@ -206,6 +208,7 @@ Insert the M2 hex standoffs into all designated mounting points in the case body
 
 If the m2 standoff doesn’t fit into the mounting holes easily, press it down very gently with a hot solder iron tip. It’ll heat up in a few seconds and will gradually slide in, melting the plastic around it, which conveniently acts as the "glue" too.
 
+
 ### d. Gluing the switches and how to replace them
 
 Mounting your choice of choc v1 or choc v2 switches onto the switch plate without any glue is pretty snug, but if you have really tight-fit keycaps, the switches will come off easily along with the keycaps whenever you remove them. 
@@ -287,12 +290,12 @@ This leaves you with just three main plugs (matrix, OLED, encoder) to disconnect
 Note on Wire Colors: Ignore the mismatched DuPont wire colors in the reference photos—spares were used and color-coded with heatshrink tubing instead.
 
 
-
-
 ### g. Mounting the OLEDs and encoders
 
-[insert_pics of oled and encoder wips 1-2]
-[insert_clip  of encoder turning! Not the gif i think kaya full clip?]
+<img width="300" alt="Tofu Dactyl v2 Encoder test gif_12fps w compression12_freeconvert com" src="https://github.com/user-attachments/assets/d4ac3b10-4613-482e-b5ac-7f4e7d410204" />
+
+
+
 
 I went with superglue for the ec12 encoder onto the switch plate, and hotglue for the oled displays since they’re more delicate tech. 
 
