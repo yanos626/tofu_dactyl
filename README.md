@@ -48,7 +48,7 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 ## Bill of materials:
 
 <details>
-<summary><b>📋 Core electronics & switches 📋</b></summary>
+<summary><b>Core electronics & switches 📋</b></summary>
 
 | Component | Quantity | Notes / Specifications |
 | :--- | :--- | :--- |
@@ -64,7 +64,7 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 </details>
 
 <details>
-<summary><b>📋 [Optional] oled displays & rotary encoders 📋</b></summary>
+<summary><b>[Optional] oled displays & rotary encoders 📋</b></summary>
 
 | Component | Quantity | Notes / Specifications |
 | :--- | :--- | :--- |
@@ -75,7 +75,7 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 </details>
 
 <details>
-<summary><b>📋 3D printed parts 📋</b></summary>
+<summary><b>3D printed parts 📋</b></summary>
 
 | Component | Quantity | Notes / Specifications |
 | :--- | :--- | :--- |
@@ -87,7 +87,7 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 </details>
 
 <details>
-<summary><b>📋 Handwiring & mounting hardware 📋</b></summary>
+<summary><b>Handwiring & mounting hardware 📋</b></summary>
 
 | Component | Quantity | Notes / Specifications |
 | :--- | :--- | :--- |
