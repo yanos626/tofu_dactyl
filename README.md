@@ -16,7 +16,7 @@ Meant to be used with palm rests, but a no palm-rest version is included. Compat
 
 Not compatible with mx switches since any tall mx keycaps will collide with each other on the aggressively curved switch plate. 
 
-### Changelog: 
+#### Changelog: 
 
 <details>
 <summary><b>12/3/2026: v2 finished (latest)</b></summary>
@@ -41,6 +41,50 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 </details>
 
 ## Bill of materials:
+
+#### Core Electronics & Switches
+
+| Component | Quantity | Notes / Specifications |
+| :--- | :--- | :--- |
+| **Choc v1 or Choc v2 switches** | 56 pcs | Low-profile mechanical switches |
+| **Choc v1 or Choc v2 keycaps** | 56 pcs | 54x 1u size + 2x 1.25u–1.5u size for the big thumb keys |
+| **Kailh 1350 hotswap sockets** | 56 pcs | Easier to solder wires onto these sockets than soldering directly onto the switch’s pin legs. |
+| **1N4148 diodes** | 56 pcs | Through-hole version |
+| **RP2040 Type-C 16MB microcontroller** | 2 pcs | Or your preferred compatible Pro Micro MCU with a similar footprint so it fits in the tray. |
+| **PJ-320A TRRS jacks** | 2 pcs | 4-pole version |
+| **TRRS cable** | 1 pc | |
+
+#### Optional Oleds and Rotary Encoders
+
+| Component | Quantity | Notes / Specifications |
+| :--- | :--- | :--- |
+| **Rotary encoders** | 2 pcs | EC11 or EC12, 15–20mm tall |
+| **Rotary knobs** | 2 pcs | recommended size approx. 16x16x11mm |
+| **0.91" OLED displays** | 2 pcs | Optional; I2C screens (left and right halves) |
+
+
+#### 3D Printed Parts
+
+| Component | Quantity | Notes / Specifications |
+| :--- | :--- | :--- |
+| **Case & switch plate** | 1 pair | Left + right, 3D printed |
+| **Bottom plate** | 1 pair | Left + right, either 3D printed using the provided STL files or acrylic sheet cut using DXF file |
+| **MCU & TRRS trays** | 1 pair | Left + right, 3D printed |
+| **Split palm rests** | 1 pair | Left + right, 3D printed or can use 3rd party like wood rests, faux leather etc., as long as similar dimensions with case. |
+
+#### Handwiring & Mounting Hardware
+
+| Component | Quantity | Notes / Specifications |
+| :--- | :--- | :--- |
+| **22–24 AWG solid core wire** | 1–2 meters | For wiring the switch columns |
+| **22–24 AWG stranded DuPont jumper wires** | 2–3 meters | For the wires between the switch plate and MCU. Easier to work with stranded than solid core wire since these will bend around a lot inside the case. |
+| **DuPont 12p housing shells** | 4 pcs | For easier plug/unplugging of switch plate from the case’s MCU tray. |
+| **Heat shrinks** | As needed | Optional, to help color code your wires. In my case it was yellow heat shrinks for column wires and blue heat shrinks for row wires. |
+| **M2 hex brass standoffs** | 24 pcs | 4–6mm tall |
+| **M2 screws** | 24 pcs | 6–8mm tall |
+| **Rubber bumper feet** | 8–10 pcs | |
+| **Tenting feet** | 1 pair | Optional, generic adhesive laptop stand feet work fine. |
+
 
 
 ## Assembly guide (handwired)
