@@ -141,17 +141,15 @@ The 3D models are provided in STEP, STL, and some in DXF format. Note the STEP f
 <img width="200" alt="5 - bottom plate choices alt w label" src="https://github.com/user-attachments/assets/5bfa4d8e-332f-4f9d-8337-dc2fb56e5e61" /> 
 <img width="200" alt="6 - switch plate choices" src="https://github.com/user-attachments/assets/a2e08f7f-119d-441c-a1a3-90c74a547147" />
 
-#### Part options:
-- **Bottom Plate options:** Can be 3D printed using the provided STL files (left and right halves), or have it laser-cut using the DXF file. i went with a 2mm thick clear acrylic, but you could do 3mm thick if you want a heavier build. This also has 3 variants:
+#### Some part options:
+- **Bottom Plate options:** Can be 3D printed using the provided STL files (left and right halves), or have it laser-cut using the DXF file. Bottom plate has 3 variants:
 	- bottom plate (left and right) w/ no palm rest
 	- bottom plate (left and right) w/ 6.5cm depth palm rest
 	- bottom plate (left and right) w/ 8.0cm depth palm rest 
 
-My build used the bottom plate with the shorter 6.5cm deep palm rest since i got small hands, but if you have longer hands you may want to go with the more standard 8.0cm deep version. 
+My build used the bottom plate with the shorter 6.5cm deep palm rest since i got small hands, but if you have longer hands go with the 8.0cm deep version as 8cm seems to be the standard depth for most pre-made palm rests. I also went with a laser cut clear acrylic plate that's 2mm thick. You could do 3mm thick instead if you want a heavier build. 
 
-		[INSERT_3_bottom_plates_comparison photo]
-
-- **Palm Rest options**: 3D printable STL file included (left half and right half). Variants are:
+- **Palm rest options**: 3D printable STL file included (left half and right half). Variants are:
 	- Palm rest (left and right) at 6.5cm depth
 	- Palm rest (left and right) at 8.0cm depth
 	
@@ -234,7 +232,7 @@ If you need to replace a superglued switch with a new switch, you can surprising
 1. Hotglue onto the 3d-printed tray.
 3. Solder 3 short dupont wires (~2cm length) to connect the trrs jack to their corresponding mcu pads. 
 
-*The right angle pin headers isn’t a required step since you can just directly solder your wires onto the microcontroller. But highly recommnded as a nice QOL. Plug/unplug any of your wires from the mcu without needing to resolder again.
+*The right angle pin headers isn’t a required step since you can just directly solder your wires onto the microcontroller. But highly recommended as a nice QOL. Plug/unplug any of your wires from the mcu without needing to resolder again.
 
 <img width="200" alt="z_GITHUB WIP PHOTOS_e mcu tray prep 1" src="https://github.com/user-attachments/assets/8c8f62ec-4e0f-4966-a22e-b0dfbd785fd7" />
 <img width="200" alt="z_GITHUB WIP PHOTOS_e mcu tray prep 2" src="https://github.com/user-attachments/assets/fb9c21da-ad6b-4aba-a2d1-c49c4a79a79b" />
