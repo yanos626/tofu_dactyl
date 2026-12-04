@@ -83,7 +83,7 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 | Component | Quantity | Notes / Specifications |
 | :--- | :--- | :--- |
 | **22–24 AWG solid core copper wire** | 1–2 meters | For wiring the switch columns. Could also be stranded wire but columns won't move around so solid is fine |
-| **22–24 AWG stranded DuPont jumper wires** | 2–3 meters | For the wires that connect the switch plate matrix to the MCUs. Easier to work with stranded copper wire than solid core wire since these will bend around a lot inside the case. |
+| **22–24 AWG stranded DuPont wires** | 10-20cm per strand, get in female+male pairs | For the wires that connect the switch plate matrix to the MCUs. Easier to work with stranded copper wire than solid core wire since these will bend around a lot inside the case. Get wire that's premade with female and male dupont housings. Tha way you don't need to crimp yourself too |
 | **DuPont 12p housing shells** | 4 pcs | easier to plug/unplug the connection between switch plate and case's mcu |
 | **Heat shrinks** | As needed | Optional, to help color code your wires. In my case it was yellow heat shrinks for column wires and blue heat shrinks for row wires. |
 | **M2 hex brass standoffs** | 24 pcs | 4–6mm tall |
