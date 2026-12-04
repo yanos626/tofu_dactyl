@@ -140,7 +140,7 @@ Prior experience with handwired keyboards is recommended. If it’s your first t
 The 3D models are provided in STEP, STL, and some in DXF format. Note the STEP file shows only the left-side parts, but you’ll just need to mirror all of them in your CAD software to generate the right-sided parts.
 
 #### Some part options:
-- **Bottom Plate options:** Can be 3D printed using the provided STL files (left and right halves), or have it laser-cut using the DXF file. Bottom plate has 3 variants:
+- **Bottom Plate options:** 3D printed using the provided STL files, or have it laser-cut using the DXF files. Bottom plate has 3 variants:
 	- bottom plate (left and right) w/ no palm rest
 	- bottom plate (left and right) w/ 6.5cm depth palm rest
 	- bottom plate (left and right) w/ 8.0cm depth palm rest 
@@ -156,13 +156,13 @@ I also went with a laser cut clear acrylic bottom plate that's 2mm thick. You co
 > [!Note]
 > If using the no-palmrest version, note the case's front lip might rub against your hand, especially when you reach for the toprow and you don't hover-type as much, or got small hands like me (see comparison pic above). 
 
-- **Palm rest options**: 3D printable STL file included (left half and right half). Variants are:
+- **Palm rest options**: 3D printed STL file included. Variants are:
 	- Palm rest (left and right) at 6.5cm depth
 	- Palm rest (left and right) at 8.0cm depth
 	
-	Alternatively you can use any 3rd party palmrest as long as it matches the dimensions of the stl file. I went with a standard 65% keyboard palm rest that I cut in half with a cheap handsaw.  
+	Alternatively you can use any 3rd party split palmrests you prefer as long as it matches the dimensions of the stl file. I went with a standard 65% keyboard palm rest that I cut in half with a mini handsaw.  
 
-- **OLED Cover:** use the DXF file to have this cut in clear acrylic at 1.5mm thickness. if you won’t be adding oled displays, you can cover its area in the switch plate using the OLED cover STL file.
+- **OLED Cover:** DXF file provided to get this cut in clear acrylic at 1.5mm thickness. if you won’t be adding oled displays, you can cover up the switch plate using the OLED cover STL file.
 - **Accent Strip (optional):** Optional as these are purely cosmetic and has no functionality, but they add some nice contrast to the case look. These can either be:
 	- 3D printed using the STL files (set to 1.5mm thickness).
 	- Or use the DXF files to have this laser-cut at an even thinner material like brass/aluminum/styrene sheet.
