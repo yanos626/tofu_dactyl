@@ -243,8 +243,8 @@ If you need to replace a superglued switch with a new switch, you can surprising
 **For the Trrs jack:** 
 1. Hotglue onto the 3d-printed tray.
 3. Solder 3 short dupont wires (~2cm length) to connect the trrs jack to their corresponding mcu pads.
-	- one end of the wire: female dupont connector (plugs into the power/data/grd pin of mcu)
-	- the other end of the wire: bare stripped wire (solder this onto the trrs jack's legs)
+	- **one end of the wire:** female dupont connector (plugs into the power/data/grd pin of mcu)
+	- **the other end of the wire:** bare stripped wire (solder this onto the trrs jack's legs)
 
 *The right angle pin headers isn’t a required step since you can just directly solder your wires onto the mcu, but highly recommended as a nice QOL. Plug/unplug any of your wires from the mcu without needing to resolder again.
 
@@ -289,8 +289,8 @@ It doesn’t make the switches traditionally "hotswappable" (since we glued them
 #### 3. Wiring the connection between switch matrix and mcu using 12p dupont housings:
 
 - Prep multiple ~15-20cm length dupont stranded wires to connect to our columns and rows in the switch plate.
-  - one end of the wire = female dupont connector.
-  - other end of the wire = bare stripped wire.
+  - **one end of the wire** = female dupont connector.
+  - **other end of the wire** = bare stripped wire.
 - Solder the bare strip-end of the wires to all columns and rows in the switch plate.
 	- In my case its total 11 wires = 6 columns (the yellow-colored wires) and 5 rows (the blue-colored wires):
 
@@ -301,8 +301,8 @@ It doesn’t make the switches traditionally "hotswappable" (since we glued them
 	- This will reveal the bare silver connector of the wire.
 - Then re-house all of these bare silver connectors to a 12p dupont housing shell.
 	- specifically use the double-row (2×6) shell version.
-	- it plugs in pretty easily, and you can take any connector out again by bending the clamp anytime.  
-	- Note: 1 of the 12 housings will be empty since we have only 11 wires. 
+	- it plugs in pretty easily, and you can take any connector out again by bending the plastic clamp anytime.  
+	- **Note**: 1 of the 12 housings will be empty since we have only 11 wires.
 
 <img width="200" alt="z_GITHUB WIP PHOTOS_f 3" src="https://github.com/user-attachments/assets/5eeedcf8-dba8-46ac-a659-6db2970f2dbe" />
 
@@ -324,23 +324,22 @@ Finally repeat the same 12p housing process, but for the MCU side this time:
 <img width="200" alt="z_GITHUB WIP PHOTOS_f 4" src="https://github.com/user-attachments/assets/b02cb872-a0c9-436d-82ad-216bf77f8379" />
 
 I used ~15-20cm length dupont wires again, where:
-- one end = male dupont connectors this time
-	- this plugs into the switch plate's female dupont plug. Re
-	- house all into a 12p housing shell.
-- other end = female dupont connectors
-	- plugs into the right-angle pin headers we soldered onto the mcu.
-	- No need to re-house into 12p housing, keep it as individual connectors).  
+- **one end** = male dupont connectors this time
+	- this plugs into the switch plate's female dupont plug. Re-house all into a 12p housing shell.
+- **other end** = female dupont connectors
+	- plugs into the right-angle pin headers we soldered onto the mcu in the previous step.
+	- No need to re-house into a 12p shell; keep it as individual connectors.  
 
 > 💡Tip: use colored heatshrinks to color-code your wires.
 
 
 #### 4. Test fit the wired-up switch plate on the case body. 
 
-At this point its best to do a quick test if the switch plate fits into the case with a screwed on bottom plate.
+At this point its best to do a quick test if the switch plate fits into the case with a screwed-on bottom plate.
 
 <img width="200" alt="z_GITHUB WIP PHOTOS_f 6" src="https://github.com/user-attachments/assets/5188b095-fa7a-4e79-9fc0-02008c7a3493" />
 
-Check that there's no out of place wires that could bulge out the bottom plate. You may need to experiment and rearrange the wires around. The dupont wires are sturdier than it looks, you can really bend them until it holds the angle that you want.   
+Check that there's no out of place wires that could bulge out the bottom plate. You may need to experiment and rearrange the wires around. The dupont wires are sturdier than they look; you can really bend them around until it holds the angle you want.   
 
 > 💡Tip: use cable ties to cable manage all the combined wires.
 
