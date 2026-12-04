@@ -130,7 +130,7 @@ Prior experience with handwired keyboards is recommended. If it’s your first t
 	c. Inserting the M2 standoff mounts
 	d. Gluing the switches and how to replace them
 	e. Soldering MCU and TRRS jack
-	f. Wiring the columns and rows, with detachable matrix
+	f. Wiring the columns and rows with a detachable matrix
 	g. Mounting the OLEDs and encoders
 	h. Mounting the palm rests
 	i. Tenting options (optional)
@@ -256,7 +256,7 @@ If you need to replace a superglued switch with a new switch, you can surprising
 | :--- |
 | Test fit the tray in the case, and plug in some female dupont wires on the male headers. If the area near the wall feels a little tight for your fingers to plug/unplug the 90degree plugged wires, you can gently bend headers to a ~45 degree angle with a plier. This can be done by hand too. Just make sure you don’t bend the right-angle headers aggressively as it might peel off the soldered mcu pads. | 
 
-### f. Wiring the columns and rows, with detachable matrix
+### f. Wiring the columns and rows with a detachable matrix
 
 Usually handwired builds solder the copper wire & diodes directly to the switch's pin legs. For this build I mounted some regular Kailh choc hotswap sockets to all switches, and soldered the copper wire from there. 
 
@@ -268,14 +268,14 @@ It doesn’t make the switches traditionally "hotswappable" (since we glued them
 
 <img width="200" height="250" alt="Tofu Dactyl v2 Detachable matrix clip_12fps compression 18" src="https://github.com/user-attachments/assets/b22bff9a-bf21-4119-9ab5-a3366baff884" />
 
-#### 1. Kailh choc hotswap socket prepping
+#### 1. Kailh choc hotswap socket prepping:
 
 - Mount the hotswap sockets onto the switches.
 - Bend the socket's silver pads upward with a tweezer. 
 
 <img width="200" alt="z_GITHUB WIP PHOTOS_f wiring a prep socket" src="https://github.com/user-attachments/assets/fb2aca0f-ad3e-4e45-9b06-8193fca89b40" />
 
-#### 2. Wiring of columns and rows:
+#### 2. Wiring the columns and rows:
 
 - Insert the solid copper wire (for columns) and diode legs (for rows) into the open gap. 
 - Bend the silver pad back down to "clamp" the wires in place, then solder.
@@ -286,7 +286,7 @@ It doesn’t make the switches traditionally "hotswappable" (since we glued them
 > [!Note]
 > When soldering onto the hotswap socket silver pads, just make sure not to add too much solder that it seeps into the hole where the switch legs lie in. There's enough space to not get close to the switch legs. 
 
-#### 3. Wiring the connection between switch matrix and mcu using 12p dupont housings:
+#### 3. Wiring the connection between switch matrix and MCU:
 
 - Prep multiple ~15-20cm length dupont stranded wires to connect to our columns and rows in the switch plate.
   - **one end of the wire** = female dupont connector.
@@ -298,11 +298,11 @@ It doesn’t make the switches traditionally "hotswappable" (since we glued them
 
 - Then on the other end of these wires are the female dupont connectors:
 	- Remove them from their 1p dupont shell by bending the plastic clamp upward w/ a thin tweezer or x-acto knife.
-	- This will reveal the bare silver connector of the wire.
-- Then re-house all of these bare silver connectors to a 12p dupont housing shell.
-	- specifically use the double-row (2×6) shell version.
-	- it plugs in pretty easily, and you can take any connector out again by bending the plastic clamp anytime.  
-	- **Note**: 1 of the 12 housings will be empty since we have only 11 wires.
+	- This will let you pull out the bare silver connector easily.
+- Then re-house all of these silver connectors to a 12p dupont housing shell.
+	- Specifically I use the double-row shell version (2×6 shell). 
+	- they plug in pretty easily, and you can take any connector out again anytime by bending the plastic clamp.  
+	- **Note**: 1 of the 12 holes in the shell will be empty since we have only 11 wires.
 
 <img width="200" alt="z_GITHUB WIP PHOTOS_f 3" src="https://github.com/user-attachments/assets/5eeedcf8-dba8-46ac-a659-6db2970f2dbe" />
 
