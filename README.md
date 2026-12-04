@@ -297,7 +297,7 @@ It doesn’t make the switches traditionally "hotswappable" (since we glued them
 <img width="200" alt="z_GITHUB WIP PHOTOS_f 2" src="https://github.com/user-attachments/assets/40d91d4a-6d7c-46f2-85b8-1ee34defee91" />
 
 - Then on the other end of all those wires with the female connectors, remove its 1p dupont housing.
-- Then re-house them instead to a 12p dupont housing shell. Only 1 of the 12 housings will be empty since its only a total of 11 wires.
+- Then re-house them instead to a 12p dupont housing shell, specifically the double-row (2×6) version. 
 
 <img width="200" alt="z_GITHUB WIP PHOTOS_f 3" src="https://github.com/user-attachments/assets/5eeedcf8-dba8-46ac-a659-6db2970f2dbe" />
 
