@@ -105,7 +105,7 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 
 ## Assembly guide (handwired)
 
-Here’ a short TLDR clip **(1min 28sec)** of how the overall build process would look like plus test fitting:
+Here’ a short TLDR clip **(1min 28sec)** of how the overall build process would look like and some test fitting:
 
   [<img width="300" alt="Screenshot 2026-12-04 211120" src="https://github.com/user-attachments/assets/e4fcc5a2-7ce1-4643-84d6-c6f66e1820bb" />
 ](https://www.youtube.com/shorts/ww9QH3xZyIE)
