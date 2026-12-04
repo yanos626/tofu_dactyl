@@ -321,8 +321,8 @@ EC11 or EC12 encoders work just fine, recommended 15-20mm in height so its not t
 
 1. Use the provided STL file palm rests
 	- (or your own 3rd party palm rests with equivalent dimensions)
-2. Mounting the rests onto the bottom plate with either:
-	- regular ol' strong double sided or vhb tape
+2. Mount the palmrests onto the bottom plate with either:
+	- regular ol' double sided or vhb tape
 	- industrial wood glue or equivalent
 	- screw mounts 
 
