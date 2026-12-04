@@ -8,7 +8,7 @@
 
 [Youtube typing test with numbers and symbols](https://www.youtube.com/shorts/IHWr49qWp8I), QWERTY layout:
 
-[<img width="200" alt="Screenshot 2026-12-04 205410" src="https://github.com/user-attachments/assets/be0a2bf4-d341-49b2-bf56-a6edb75aab5b" />](https://www.youtube.com/shorts/IHWr49qWp8I)
+[<img width="300" alt="Screenshot 2026-12-04 205410" src="https://github.com/user-attachments/assets/be0a2bf4-d341-49b2-bf56-a6edb75aab5b" />](https://www.youtube.com/shorts/IHWr49qWp8I)
 
 
 
