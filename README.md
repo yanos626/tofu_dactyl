@@ -48,7 +48,7 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 | :--- | :--- | :--- |
 | **Choc v1 or Choc v2 switches** | 56 pcs | Low-profile mechanical switches |
 | **Choc v1 or Choc v2 keycaps** | 56 pcs | 54x 1u size + 2x 1.25u–1.5u size for the big thumb keys |
-| **Kailh 1350 hotswap sockets** | 56 pcs | Easier to solder wires onto these sockets than soldering directly onto the switch’s pin legs. |
+| **Kailh 1350 hotswap sockets** | 56 pcs | Recommended, easier to solder wires onto these than soldering directly onto the switch’s pin legs. |
 | **1N4148 diodes** | 56 pcs | Through-hole version |
 | **RP2040 Type-C 16MB microcontroller** | 2 pcs | Or your preferred compatible Pro Micro MCU with a similar footprint so it fits in the tray. |
 | **PJ-320A TRRS jacks** | 2 pcs | 4-pole version |
