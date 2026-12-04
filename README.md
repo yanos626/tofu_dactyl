@@ -54,19 +54,34 @@ Prior experience with handwired keyboards is recommended. If it’s your first t
 
 Here’ a short tldr video clip of the overall build process:
 
-[INSERT_CLIP_VIDEO_HERE]
+
+https://github.com/yanos626/tofu_dactyl/blob/main/video%20clips/Github%20-%20tdv2%20full%20build%20process%20preview%20clip.mp4 
+
 
 | 💡 **"Can I CNC machine the case?"** |
 | :--- |
 | I’ve only 3D-printed my keyboard builds, so this is uncharted territory. Seems technically possible, but you may need to adjust the model’s clearances and make sure the metal won’t short any of your wiring. I’d suggest doing CNC for the simpler parts first, like the accent strips or just the bottom plate. |
 
 
-
-
   
-### a. 3d-printing the files
+### a. Component selection and 3d-printing
 
 ### b. Sanding and painting (optional)
+
+[insert_case_wip sanding painting filling pics]
+
+The case and switch plate (left and right halves) were all printed on budget PLA, so layer lines are very visible. 
+
+An optional step but here’s how i reduced the lines:
+1. Sanded the case surfaces gradually with:
+- 200 → 600 → 1500 → 8000 grit.
+3. Spraypainted the case with primer (matte black). 
+4. Looked for surface imperfections. If so, repeat sanding until satisfied. 
+5. Painted case body again with primer (gloss black). 
+6. Painted over the primer with these chosen colors, applied with an airbrush:
+- matte dark green for switch plate.
+- satin chrome silver for case body.
+
 
 ### c. Inserting m2 standoff mounts
 
