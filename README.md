@@ -156,7 +156,7 @@ You could do 3mm thick instead if you want a heavier build.
 	- Palm rest (left and right) at 8.0cm depth
 	
 	Alternatively you can go with any 3rd party palmrest you can find as long as it can
-match the dimensions of the case halves. I went with a standard 65% keyboard palm rest
+match the dimensions of the stl file sample. I went with a standard 65% keyboard palm rest
 that I cut in half with a cheap handsaw.  
 
 - **OLED Cover:** use the DXF file to have this cut in clear acrylic at 1.5mm thickness. if you won’t be adding oled displays, you can cover its area in the switch plate using the OLED cover STL file.
@@ -182,7 +182,7 @@ the case. Used thin double sided tape to slap them on the case.
 The case and switch plate (left and right halves) were all printed on budget PLA filament, so layer lines are very visible. Here’s how i reduced the lines:
 
 <img width="200" alt="13 - case sandpainting work" src="https://github.com/user-attachments/assets/3c4b6426-03ae-45f6-860e-dd5e8aff824c" />
-<img width="200" alt="15 - case sandpainting work - strips stuff" src="https://github.com/user-attachments/assets/12e38f7f-17ba-4bf6-a647-2b9e378214eb" />
+<img width="200" alt="z_GITHUB WIP PHOTOS_b sanding" src="https://github.com/user-attachments/assets/2b30a016-3d10-4a0c-bb6b-87cf9375e945" />
 
 1. Sanded the case surfaces gradually with:
     - 200 → 600 → 1500 → 8000 grit.
