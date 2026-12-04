@@ -102,7 +102,7 @@ Prior experience with handwired keyboards is recommended. If it’s your first t
 - [Program & Wire: QMK on RP2040](https://ryanis.cool/cosmos/docs/qmk-rp2040/), Cosmos Keyboards Docs
 - Subreddit community [r/handwiredkeyboards](https://www.reddit.com/r/HandwiredKeyboards/) 
 
-Here’ a short tldr preview clip (1min 28sec) of the overall build process:
+Here’ a short tldr clip (1min 28sec) of how the overall build process would look and some initial test fitting:
 
 [<img width="300" alt="Screenshot 2026-12-04 211120" src="https://github.com/user-attachments/assets/e4fcc5a2-7ce1-4643-84d6-c6f66e1820bb" />
 ](https://www.youtube.com/shorts/ww9QH3xZyIE)
