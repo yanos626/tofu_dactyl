@@ -258,22 +258,22 @@ Just make sure you don’t bend the right-angle headers aggressively as it might
 
 ### f. Wiring the columns and rows, with detachable matrix
 
-Main subsections in here let’s do:
+Usually handwired builds solder the copper wire & diodes directly to the switch's pin legs. For this build I mounted some regular Kailh choc hotswap sockets to all switches, and soldered the copper wire from there. 
 
-- Kailh choc hotswap socket prepping
-- Wiring of columns
-- Wiring of rows
-	- Insert pic of detachable matrix
-- Wiring connection between matrix and mcu
-	- (dupont 12p housing tip here)
+It doesn’t make the switches traditionally "hotswappable" (since we glued them to the plate in the earlier step), but soldering onto the sockets will:
+- make handwriting way easier since you have a larger surface area to solder onto.
+- create a “detachable wiring matrix” that we can:
+	- reuse in other builds with a similar layout, or
+	- if you want to replace the switches and/or switch plate without having to redo the wire matrix again. 
 
-- Insert a general guide pic of a sample diagram of what dupont wire was used and length and if its female or male 
+[nsert a general guide pic of a sample diagram of what dupont wire was used and length and if its female or male]
 
-Usually handwired keyboard builds solder the copper wire and diodes directly from the switch pin legs to the microcontroller. 
-For this build, i just added Kailh choc hotswap sockets first to all the switches, and soldered the copper wire from there. It doesn’t make the switches traditioanally hotswappable (since we glued them to the plate in the previous step), but soldering onto the sockets will:
-make handwriting easier since you have a larger surface area to solder onto. 
-Create a “detachable wiring matrix” that you could reuse in other builds with a similar layout, or if you want to replace the switches/switch plate without having to redo the whole wiring matrix again. 
-Insert pic of detachable matrix, 
+
+1. Kailh choc hotswap socket prepping
+2. Wiring of columns
+3. Wiring of rows (Insert pic of detachable matrix
+4. Wiring connection between matrix and mcu (dupont 12p housing tip here)
+
 
 Key Tips:
 Wire Gauge: Both 22–24 AWG solid-core and stranded wire work well; the matrix will hold its shape even when detached (stranded is just slightly more flexible).
