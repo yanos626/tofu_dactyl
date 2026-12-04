@@ -104,18 +104,19 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 </details>
 
 ## Assembly guide (handwired)
-I went with a QMK VIAL-based wired rp2040 build. If you have your own microcontroller and handwiring process, you can go straight to printing the needed parts and likely can skip a lot of the steps below. 
 
-Prior experience with handwired keyboards is recommended. If it’s your first time, these are helpful sources I always come back to:
-
-- [How to Build a Handwired Keyboard](https://www.youtube.com/watch?v=hjml-K-pV4E), @joe_scotto 
-- [Program & Wire: QMK on RP2040](https://ryanis.cool/cosmos/docs/qmk-rp2040/), Cosmos Keyboards Docs
-- Subreddit community [r/handwiredkeyboards](https://www.reddit.com/r/HandwiredKeyboards/) 
-
-Here’ a short TLDR clip (1min 28sec) of how the overall build process would look like plus test fitting:
+Here’ a short TLDR clip **(1min 28sec)** of how the overall build process would look like plus test fitting:
 
   [<img width="300" alt="Screenshot 2026-12-04 211120" src="https://github.com/user-attachments/assets/e4fcc5a2-7ce1-4643-84d6-c6f66e1820bb" />
 ](https://www.youtube.com/shorts/ww9QH3xZyIE)
+
+I went with a QMK VIAL-based wired rp2040 build. If you have your own preferred microcontroller and handwiring process, you can go straight to 3dprinting the needed parts and likely can skip a lot of the steps below. 
+
+Prior experience with handwired keyboards is recommended. If it’s your first time, these are helpful sources I always come back to:
+
+- [How to Build a Handwired Keyboard](https://www.youtube.com/watch?v=hjml-K-pV4E) by @joe_scotto 
+- [Program & Wire: QMK on RP2040](https://ryanis.cool/cosmos/docs/qmk-rp2040/) by Cosmos Keyboards Docs
+- Subreddit community [r/handwiredkeyboards](https://www.reddit.com/r/HandwiredKeyboards/) 
 
 
 | 💡 **"Can I CNC machine the case?"** |
