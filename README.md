@@ -6,9 +6,9 @@
 <img width="300" alt="1 - Cover shot 3parter a - no title" src="https://github.com/user-attachments/assets/6dbe602c-1ac4-4ca7-bc72-b08c73bbaa33" />
 
 
-[Youtube typing test with numbers and symbols](https://www.youtube.com/shorts/IHWr49qWp8I), QWERTY layout:
+Youtube typing test with numbers and symbols, QWERTY layout:
 
-[<img width="300" alt="Screenshot 2026-12-04 205410" src="https://github.com/user-attachments/assets/be0a2bf4-d341-49b2-bf56-a6edb75aab5b" />](https://www.youtube.com/shorts/IHWr49qWp8I)
+[<img width="300" alt="Screenshot 2026-12-04 211435" src="https://github.com/user-attachments/assets/b2f50f6a-2076-4041-adfa-77fb96ba7180" />](https://www.youtube.com/shorts/IHWr49qWp8I)
 
 
 
@@ -102,7 +102,7 @@ Prior experience with handwired keyboards is recommended. If it’s your first t
 - [Program & Wire: QMK on RP2040](https://ryanis.cool/cosmos/docs/qmk-rp2040/), Cosmos Keyboards Docs
 - Subreddit community [r/handwiredkeyboards](https://www.reddit.com/r/HandwiredKeyboards/) 
 
-Here’ a short tldr video clip of the overall build process:
+Here’ a short tldr preview clip (1min 28sec) of the overall build process:
 
 [<img width="300" alt="Screenshot 2026-12-04 211120" src="https://github.com/user-attachments/assets/e4fcc5a2-7ce1-4643-84d6-c6f66e1820bb" />
 ](https://www.youtube.com/shorts/ww9QH3xZyIE)
