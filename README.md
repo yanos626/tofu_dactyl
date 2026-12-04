@@ -127,9 +127,11 @@ The case and switch plate (left and right halves) were all printed on budget PLA
 1. Sanded the case surfaces gradually with:
     - 200 → 600 → 1500 → 8000 grit.
 3. Spraypainted the case with primer (matte black). 
-4. Looked for surface imperfections. If so, repeat sanding until satisfied. 
-5. Painted case body again with primer (gloss black). 
-6. Painted over the primer with these chosen colors, applied with an airbrush:
+4. Looked for surface imperfections. If so,
+    - add epoxy/wood type filler as needed.
+    - and repeat sanding until satisfied. 
+6. Painted case body again with primer (gloss black). 
+7. Painted over the primer with these chosen colors, applied with an airbrush:
     - matte dark green for switch plate.
     - satin chrome silver for case body.
 
