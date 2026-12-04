@@ -1,9 +1,9 @@
 # Tofu Dactyl v2 split keyboard
 3d model files and build guide for the “Tofu Dactyl” style split keyboard
 
-[insert_main_cover_pics_1-2]
+<img width="400" alt="2 - second shot - wood palm rest b  alt" src="https://github.com/user-attachments/assets/54177dd3-2097-40f0-bd69-0532c32430cb" />
 
-[insert youtube typing test hyperlink or upload 40sec clip directly]
+<img width="400" alt="1 - Cover shot 3parter a - no title" src="https://github.com/user-attachments/assets/6dbe602c-1ac4-4ca7-bc72-b08c73bbaa33" />
 
 
 ## Overview
@@ -18,25 +18,51 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 
 ### Changelog: 
 
-**12/3/2026: v2 design done (latest)**
+<details>
+<summary><b>12/3/2026: v2 finished (latest)</b></summary>
 
-- separated switch plate from case body, for easier handwiring and doing two-tone case colors. 
-- added separate accent strips 
-- revised the overall design again in fusion360 for a more polished look
-- sticked with mx-spaced switch plate .
-- provided full 3d modelfiles this time (stl, step, dxf)
+- Separated switch plate from case body for easier handwiring and doing two-tone case colors
+- Added separate accent strips
+- Revised the overall design again in Fusion 360 for a more polished look
+- Sticked with MX-spaced switch plate
+- Provided full 3D model files this time (STL, STEP, DXF) + handwiring guide
 
-**6/14/2026: v1 design done (old)**
-- made first version using fusion360 and cosmos generator pro.
-- switch plate and case body are one singular 3d model; less easy to handwire in.
-- modeled the firmware mainly after the Sofle’s similar layout.
-- Incomplete 3d files provided; manually cut acrylic bottom plate.
-- I wouldn’t recommend v1 anymore, but you can check out the files in [Printables](https://www.printables.com/model/1752933-tofu-dactyl-v1-split-keyboard-case).  
+</details>
+
+<details>
+<summary><b>6/14/2026: v1 finished (old)</b></summary>
+
+- Made first version using Fusion 360 and Cosmos Generator Pro
+- Switch plate and case body are one singular 3D model; less easy to handwire in
+- Modeled the firmware mainly after the Sofle’s similar layout
+- Incomplete 3D files provided; manually cut acrylic bottom plate
+- I wouldn’t recommend v1 anymore, but you can check out the files in [Printables](https://www.printables.com/model/1752933-tofu-dactyl-v1-split-keyboard-case).
+
+</details>
 
 ## Bill of materials:
 
 
 ## Assembly guide (handwired)
+I went with a QMK VIAL-based wired rp2040 build. If you have your own microcontroller and handwiring process, you can go straight to downloading the STL files and skip a lot of the steps below. 
+
+Prior experience with handwired keyboards is recommended. If it’s your first time, these are helpful sources I always come back to:
+
+- [How to Build a Handwired Keyboard](https://www.youtube.com/watch?v=hjml-K-pV4E), @joe_scotto 
+- [Program & Wire: QMK on RP2040](https://ryanis.cool/cosmos/docs/qmk-rp2040/), Cosmos Keyboards Docs
+- Subreddit community [r/handwiredkeyboards](https://www.reddit.com/r/HandwiredKeyboards/) 
+
+Here’ a short tldr video clip of the overall build process:
+
+[INSERT_CLIP_VIDEO_HERE]
+
+| 💡 **"Can I CNC machine the case?"** |
+| :--- |
+| I’ve only 3D-printed my keyboard builds, so this is uncharted territory. Seems technically possible, but you may need to adjust the model’s clearances and make sure the metal won’t short any of your wiring. I’d suggest doing CNC for the simpler parts first, like the accent strips or just the bottom plate. |
+
+
+
+
   
 ### a. 3d-printing the files
 
