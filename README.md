@@ -6,6 +6,12 @@
 <img width="300" alt="1 - Cover shot 3parter a - no title" src="https://github.com/user-attachments/assets/6dbe602c-1ac4-4ca7-bc72-b08c73bbaa33" />
 
 
+[Youtube typing test with numbers and symbols](https://www.youtube.com/shorts/IHWr49qWp8I), QWERTY layout:
+
+[<img width="200" alt="Screenshot 2026-12-04 205410" src="https://github.com/user-attachments/assets/be0a2bf4-d341-49b2-bf56-a6edb75aab5b" />](https://www.youtube.com/shorts/IHWr49qWp8I)
+
+
+
 ## Overview
 
 A 3d-printed handwired split keyboard case design, inspired mainly by: 
@@ -97,9 +103,6 @@ Prior experience with handwired keyboards is recommended. If it’s your first t
 - Subreddit community [r/handwiredkeyboards](https://www.reddit.com/r/HandwiredKeyboards/) 
 
 Here’ a short tldr video clip of the overall build process:
-
-
-https://github.com/yanos626/tofu_dactyl/blob/main/video%20clips/Github%20-%20tdv2%20full%20build%20process%20preview%20clip.mp4 
 
 
 | 💡 **"Can I CNC machine the case?"** |
