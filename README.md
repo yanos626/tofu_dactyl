@@ -94,13 +94,13 @@ Meant to be used with palm rests, but a no palm-rest version is included. Compat
 | Component | Quantity | Notes / Specifications |
 | :--- | :--- | :--- |
 | **22–24 AWG solid core copper wire** | 1–2 meters | For wiring the switch columns. Could also be stranded wire but columns won't move around so solid is fine |
-| **22–24 AWG stranded DuPont wires** | ~50pcs of 15-20cm long dupont wires, pretty cheap and usually comes pre-made with various M-F, M-M, F-F options. Get in female+male pairs | For the wires that connect the switch plate matrix to the MCUs. Easier to work with stranded copper wire than solid core wire since these will bend around a lot inside the case. |
-| **DuPont 12p housing shells**  double-row (2×6) version | 4 pcs | easier to plug/unplug the connection between switch plate and case's mcu |
+| **standard Dupont wires** | ~50pcs of 15-20cm long dupont wires, pretty cheap and usually comes pre-made with various M-F, M-M, F-F options. Get in female+male pairs | For the wires that connect between the switch plate matrix and MCUs. They're usually stranded copper wire, which is easier to work with than solid core wire since these will bend around a lot inside the case. |
+| **DuPont 12p housing shells**  double-row (2×6) version | 4 pcs | easier to plug/unplug the connection between switch plate and MCU |
 | **Heat shrinks** | As needed | Optional, to help color code your wires. In my case it was yellow heat shrinks for column wires and blue heat shrinks for row wires. |
 | **M2 hex brass standoffs** | 24 pcs | 4–6mm tall |
 | **M2 screws** | 24 pcs | 6–8mm tall |
 | **Rubber bumper feet** | 8–10 pcs | |
-| **Tenting feet** | 1 pair | Optional, generic adhesive laptop stand feet work fine. |
+| **Tenting feet** | 1-2 pairs | Optional, generic adhesive laptop feet work fine. |
 
 </details>
 
@@ -133,7 +133,7 @@ Prior experience with handwired keyboards is recommended. If it’s your first t
 	f. Wiring the columns and rows with a detachable matrix
 	g. Mounting the OLEDs and encoders
 	h. Mounting the palm rests
-	i. Tenting options (optional)
+	i. Tenting (optional)
 
 ### a. Parts selection and 3d-printing
 
