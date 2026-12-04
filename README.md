@@ -295,7 +295,7 @@ I went with 4 total pcs of generic laptop stand feet. 2 on each side.
 ## VIAL firmware (WIP)
 I’ll share my uf2 files and source code when i get the time to clean it up. But for context I mainly based my handwiring matrix and rp2040 vial firmware on the Sofle keyboard’s firmware. 
 
-The Sofle has a very similar 4x6 layout with encoders and oleds so I didn’t have to create code from scratch. 
+The Sofle has a very similar 4x6 layout and thumb cluster + encoders and oleds, so I didn’t have to totally create code from scratch. 
 
 ## Future
 12/2026: This is more of a personal one-off project, so I have no plans to make other variants for now (like a switch plate with a trackball/pad, use of flexi-pcbs, a wireless version with battery, or other layouts besides 4x6 etc). 
