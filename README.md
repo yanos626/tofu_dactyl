@@ -137,12 +137,16 @@ The case and switch plate (left and right halves) were all printed on budget PLA
 
 
 ### c. Inserting m2 standoff mounts
+-
 
 ### d. Gluing the switches (recommended)
+-
 
 ### e. Soldering MCU and TRRS jack
+-
 
 ### f. Soldering columns and rows
+-
 
 
 
