@@ -57,7 +57,7 @@ Not compatible with mx switches since any tall mx keycaps will collide with each
 | **Kailh 1350 hotswap sockets** | 56 pcs | Recommended, easier to solder wires onto these than soldering directly onto the switch’s pin legs. |
 | **1N4148 diodes** | 56 pcs | Through-hole version |
 | **RP2040 Type-C 16MB microcontroller** | 2 pcs | Or your preferred compatible Pro Micro MCU with a similar footprint so it fits in the tray. |
-| **Male right angle pin headers** | 48 pcs | 2.54 standard pitch, that standard dupont wires can plug into |
+| **Male right angle pin headers** | 48 pcs | 2.54 standard pitch, enough pieces to fill the two microcontrollers. For standard dupont wires to plug into |
 | **PJ-320A TRRS jacks** | 2 pcs | 4-pole version |
 | **TRRS cable** | 1 pc | |
 
