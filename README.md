@@ -14,7 +14,7 @@
 
 ## Overview
 
-A 3d-printed handwired split keyboard case design, inspired mainly by: 
+A 3d-printed handwired split keyboard design, inspired mainly by: 
 - mech keyboards w/ minimalist designs like the KBDfans Tofu, Qwertykeys Neo, and Qi65. 
 - split keyboards w/ curved keywells like the Glove80 and various dactyl variants.
 
