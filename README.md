@@ -148,7 +148,7 @@ The 3D models are provided in STEP, STL, and some in DXF format. Note the STEP f
 	My build used the bottom plate with the 6.5cm deep palm rest since i got small hands,
 but if you have longer hands go with the 8.0cm deep version (which is also the standard
 depth for most pre-made palm rests). I also went with a laser cut clear acrylic bottom
-plate that's 2mm thick. You could do 3mm thick too if you want a heavier build. 
+plate that's 2mm thick. You could do 3mm thick if you want a heavier-feeling build. 
 
 - **Palm rest options**: 3D printable STL file included (left half and right half). Variants are:
 	- Palm rest (left and right) at 6.5cm depth
@@ -253,7 +253,39 @@ Just make sure you don’t bend the right-angle headers aggressively as it might
 
 ### f. Wiring the columns and rows, with detachable matrix
 
--
+Main subsections in here let’s do:
+
+- Kailh choc hotswap socket prepping
+- Wiring of columns
+- Wiring of rows
+	- Insert pic of detachable matrix
+- Wiring connection between matrix and mcu
+	- (dupont 12p housing tip here)
+
+- Insert a general guide pic of a sample diagram of what dupont wire was used and length and if its female or male 
+
+Usually handwired keyboard builds solder the copper wire and diodes directly from the switch pin legs to the microcontroller. 
+For this build, i just added Kailh choc hotswap sockets first to all the switches, and soldered the copper wire from there. It doesn’t make the switches traditioanally hotswappable (since we glued them to the plate in the previous step), but soldering onto the sockets will:
+make handwriting easier since you have a larger surface area to solder onto. 
+Create a “detachable wiring matrix” that you could reuse in other builds with a similar layout, or if you want to replace the switches/switch plate without having to redo the whole wiring matrix again. 
+Insert pic of detachable matrix, 
+
+Key Tips:
+Wire Gauge: Both 22–24 AWG solid-core and stranded wire work well; the matrix will hold its shape even when detached (stranded is just slightly more flexible).
+Handling: Avoid tugging too hard when removing the matrix, or you risk snapping a solder joint.
+Heat Safety: You can mount the hotswap sockets directly onto the switches before soldering. The socket's silver solder pads sit far enough away from the switch pins that your iron won't melt the switch housing.
+Step-by-Step Matrix Assembly
+Mount the hotswap sockets onto the installed switches.
+Bend the silver solder pad facing you upward: [Image: Bent hotswap pad]
+Insert your copper wire or diode leg into the gap (this build uses 22 AWG solid-core wire, though stranded works too).
+Bend the silver pad back down to clamp the wire in place, then solder: [Image: Clamped and soldered pad]
+Using a 12 in one DuPont housing shell: 
+To easily separate the switch plate from the case for maintenance without desoldering, group your wires into multi-pin DuPont housing shells:
+Switch plpate matrix: i went with a 12p housing so it can accommodate the 6 wires worth of columns, and 5 wires worth of rows. 
+OLED & Encoders: Smaller 1x4 housings.
+This leaves you with just three main plugs (matrix, OLED, encoder) to disconnect when opening the board. (Tip: You could combine everything into a single 24-pin motherboard-style plug, though larger housings are much harder to pull apart).
+Note on Wire Colors: Ignore the mismatched DuPont wire colors in the reference photos—spares were used and color-coded with heatshrink tubing instead.
+
 
 
 
