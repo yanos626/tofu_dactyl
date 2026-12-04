@@ -163,7 +163,9 @@ that I cut in half with a cheap handsaw.
 - **Accent Strip (optional):** Optional as these are purely cosmetic and has no functionality, but they add some nice contrast to the case look. These can either be:
 	- 3D printed using the STL files (set to 1.5mm thickness).
 	- Or use the DXF files to have this laser-cut at an even thinner material like brass/aluminum/styrene sheet.
-	- even some colored sticker paper could work. 
+	- even some colored sticker paper could work.
+
+	<img width="200" alt="z_GITHUB WIP PHOTOS_a parts options - strips" src="https://github.com/user-attachments/assets/6e936357-c3f2-4eab-888d-4922647197e0" />
 
 	My build used a 0.5mm thick styrene sheet i cut to shape.
 The thinner the material, the more recessed the strips will look on
@@ -173,7 +175,7 @@ the case. Used thin double sided tape to slap them on the case.
 	- Switch plate (left and right) without encoder
 	- Switch plate (left and right) with encoder
 
-<img width="200" alt="6 - switch plate choices" src="https://github.com/user-attachments/assets/a2e08f7f-119d-441c-a1a3-90c74a547147" />
+	<img width="200" alt="6 - switch plate choices" src="https://github.com/user-attachments/assets/a2e08f7f-119d-441c-a1a3-90c74a547147" />
 
 ### b. Sanding and painting (optional)
 
