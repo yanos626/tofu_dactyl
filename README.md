@@ -261,19 +261,20 @@ Just make sure you don’t bend the right-angle headers aggressively as it might
 Usually handwired builds solder the copper wire & diodes directly to the switch's pin legs. For this build I mounted some regular Kailh choc hotswap sockets to all switches, and soldered the copper wire from there. 
 
 It doesn’t make the switches traditionally "hotswappable" (since we glued them to the plate in the earlier step), but soldering onto the sockets will:
-- make handwriting way easier since you have a larger surface area to solder onto.
-- create a “detachable wiring matrix” that we can:
-	- reuse in other builds with a similar layout, or
-	- if you want to replace the switches and/or switch plate without having to redo the wire matrix again. 
+- make handwiring the matrix way easier since we have a larger surface area to solder onto.
+- create a “detachable matrix” that will allow us to:
+	- reuse the wiring in other builds with a similar layout, or
+	- replace the switches and/or switch plate easily without having to resolder the matrix again. 
 
-[nsert a general guide pic of a sample diagram of what dupont wire was used and length and if its female or male]
-
+<img width="200" height="250" alt="Tofu Dactyl v2 Detachable matrix clip_12fps compression 18" src="https://github.com/user-attachments/assets/b22bff9a-bf21-4119-9ab5-a3366baff884" />
 
 #### 1. Kailh choc hotswap socket prepping
 
 - Mount the hotswap sockets onto the switches.
 - Bend the socket's silver pads upward with a tweezer. 
- 
+
+<img width="200" alt="z_GITHUB WIP PHOTOS_f wiring a prep socket" src="https://github.com/user-attachments/assets/fb2aca0f-ad3e-4e45-9b06-8193fca89b40" />
+
 #### 2. Wiring of columns and rows:
 
 - Insert your solid copper wire and diode leg into the gap. 
