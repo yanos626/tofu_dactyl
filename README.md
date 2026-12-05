@@ -395,9 +395,9 @@ I reckon most 3rd party tenting feet could work, as long as there's enough suppo
 I went with 4 total pcs of generic laptop stand feet you can find in amazon/aliex. 2 on each side.
 
 ## VIAL firmware (WIP)
-I *might share my uf2 files and source code if i get the time to clean it up. But for context I pretty much based my handwiring matrix and rp2040 vial firmware on the Sofle keyboard’s firmware. 
+I *might share my uf2 files and source code if i get the time to clean it up. But for context I pretty much based my handwiring matrix and rp2040 vial firmware on the [Sofle](https://github.com/josefadamcik/SofleKeyboard) keyboard’s firmware. 
 
-The Sofle has a very similar 4x6 layout and thumb cluster + encoders and oleds, so I didn’t have to create firmware code from scratch. 
+The Sofle has a very similar 4x6 layout and thumb cluster + encoders and oleds, so I didn’t have to create firmware code from scratch. I think i mainly followed my wiring logic and pinout after Splitkb's version of the Sofle. They have great documentation of this here: https://docs.splitkb.com/doc/aurora_sofle_rev1.pdf 
 
 ## Future
 12/2026: This is more of a personal project, so I have no plans to make other variants for now (like a switch plate with a trackball/pad, use of flexi-pcbs, a wireless version with battery, or other layouts besides 4x6 etc). 
