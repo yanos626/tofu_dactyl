@@ -265,8 +265,8 @@ Usually handwired builds solder the copper wire & diodes directly to the switch'
 It doesn’t make the switches traditionally "hotswappable" (since we glued them to the plate in the earlier step), but soldering onto the sockets will:
 - make handwiring the matrix way easier since we have a larger surface area to solder onto.
 - create a “detachable switch matrix” that will allow us to:
-	- reuse the wiring in other builds with a similar layout, or
-	- replace the switches and/or switch plate easily without having to resolder the wiring matrix again. 
+	- reuse the wiring in other builds with a similar layout. ✅
+	- replace the switches and/or switch plate easily without having to resolder the wiring matrix again. ✅ 
 
 <img width="200" alt="f_wiring1_detachedmatrixgif" src="doc%20images/f_wiring1_detachedmatrixgif.gif" />
 
@@ -279,7 +279,8 @@ It doesn’t make the switches traditionally "hotswappable" (since we glued them
 
 #### 2. Wiring the columns and rows:
 
-- Insert the solid copper wire (for columns) and diode legs (for rows) into the open gap. 
+- Insert the solid copper wire (for columns) and diode legs (for rows) into the open gap.
+	- ℹ️ you could technically use stranded copper wire for the columns, but the wire matrix will feel more limpy/won't hold its shape as much compared to what you see in my sample gif image above.   
 - Bend the silver pad back down to "clamp" the wires in place, then solder.
 - The resulted wiring would look like this:
 
