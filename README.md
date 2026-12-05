@@ -297,26 +297,28 @@ It doesn’t make the switches traditionally "hotswappable" (since we glued them
 <img width="200" alt="z_GITHUB WIP PHOTOS_f 2" src="https://github.com/user-attachments/assets/40d91d4a-6d7c-46f2-85b8-1ee34defee91" />
 
 - Then on the other end of these wires are the female dupont connectors:
-	- Remove them from their 1p dupont shell by bending the plastic clamp upward w/ a thin tweezer or x-acto knife.
+	- Remove them from their 1p dupont shell by gently bending the plastic clamp upward w/ a tweezer or x-acto knife.
 	- This will let you pull out the bare silver connector easily.
 - Then re-house all of these silver connectors to a 12p dupont housing shell.
-	- Specifically I use the double-row shell version (2×6 shell). 
-	- they plug in pretty easily, and you can take any connector out again anytime by bending the plastic clamp.  
+	- I used the double-row shell version (2×6 shell). 
+	- they plug in pretty easily, and if you make a mistake you can take the connector out again anytime by bending the plastic clamp.  
 	- **Note**: 1 of the 12 holes in the shell will be empty since we have only 11 wires.
 
 <img width="200" alt="z_GITHUB WIP PHOTOS_f 3" src="https://github.com/user-attachments/assets/5eeedcf8-dba8-46ac-a659-6db2970f2dbe" />
 
+> 💡Tip: i labeled the housing with a permanent marker to remind me which wire hole is column 0, row 0 etc.  
 
-For the OLED / Encoders: I used smaller 4p dupont housing shells.
 
-In this build the endresult is having just **three main "plugs"** between switch plate and case body: 
-- the switch plate's 12p plug
-- the OLED's plugs
-- the encoder's plug
+As for the OLED / Encoders, I used smaller 4p dupont housing shells.
+
+The endresult would look something like this, where we have just **three main "plugs"** between the switch plate and case body: 
+- the switch plate's big 12p plug
+- the OLED screen's plugs
+- the encoder's plugs
 
 <img width="300" alt="PXL_20261130_143915238 PORTRAIT-2" src="https://github.com/user-attachments/assets/3ada3cfb-ed56-4f94-a0fd-75be1e2e71b8" />
 
-You can definitely experiment and just combine everything into a single 24p housing shell, or use alternative connectors like **JST**. I just had tons of dupont wire at the time so i went with that.   
+You can definitely experiment with the connectors, like say, combine everything into a single big 24p housing shell, or use alternative connectors like **JST PH/ZH** etc. I just had tons of spare dupont wires and heatshrinks at the time so i went with that.   
 
 Finally repeat the same 12p housing process, but for the MCU side this time:
 
