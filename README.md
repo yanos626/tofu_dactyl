@@ -144,11 +144,11 @@ The 3D models are provided in STEP, STL, and some in DXF format. Note the STEP f
 	- bottom plate (left and right) w/ 6.5cm depth palm rest
 	- bottom plate (left and right) w/ 8.0cm depth palm rest 
 
-<img width="200" alt="a_parts_options_bottom_plate" src="doc%20images/a_parts_options_bottom_plate.jpg" />
+	<img width="200" alt="a_parts_options_bottom_plate" src="doc%20images/a_parts_options_bottom_plate.jpg" />
 
-My build used the bottom plate w/ the 6.5cm deep palm rest since i got small hands, but if you have longer hands go with the 8.0cm deep version, which seems to be the standard depth most pre-made keyboard palmrests use. I also went with a laser cut clear acrylic bottom plate that's 2mm thick. You could do 3mm thick if you want a heavier-feeling build. 
+	- My build used the bottom plate w/ the 6.5cm deep palm rest since i got small hands, but if you have longer hands go with the 8.0cm deep version, which seems to be the standard depth most pre-made keyboard palmrests use. I also went with a laser cut clear acrylic bottom plate that's 2mm thick. You could do 3mm thick if you want a heavier-feeling build. 
 
-<img width="200" alt="a_parts_options_rest_vs_norest" src="doc%20images/a_parts_options_rest_vs_norest.jpg" />
+	<img width="200" alt="a_parts_options_rest_vs_norest" src="doc%20images/a_parts_options_rest_vs_norest.jpg"/>
 
 > [!Note]
 > If you choose the no-palmrest version, note the case's front lip might rub against your hand, especially when you reach for the toprow and you don't hover-type as much, or got small hands like me (see comparison pic above). 
@@ -157,17 +157,20 @@ My build used the bottom plate w/ the 6.5cm deep palm rest since i got small han
 	- Palm rest (left and right) at 6.5cm depth
 	- Palm rest (left and right) at 8.0cm depth
 	
-	Alternatively you can use any 3rd-party split palmrests you prefer as long as it has similar dimensions as the stl file. I went with a standard 65% keyboard wood palm rest that I cut in half with a mini handsaw:
+	Alternatively you can use any 3rd-party split palmrests you prefer as long as it has similar dimensions as the stl file. I went with a standard 65% keyboard wood palm rest that I cut in half with a cheap mini handsaw. Takes about 3 minutes + some sanding to smooth out the cut sides. 
 
-
+	<img width="200" alt="a_parts_options_woodsaw_sample" src="doc%20images/a_parts_options_woodsaw_sample.jpg" />
 
 - **OLED cover:** DXF file provided to get this cut in clear acrylic at 1.5mm thickness. if you won’t be adding oled displays, you can cover up the switch plate using the OLED cover STL file.
-- **Accent strips (optional):** Optional as these are purely cosmetic and has no functionality, but they add some nice contrast to the case look. These can either be:
-	- 3D printed using the STL files (set to 1.5mm thickness).
+
+	<img width="200" alt="a_parts_options_oledimage" src="doc%20images/a_parts_options_oledimage.jpg" />
+
+- **Accent strips (optional):** These are purely cosmetic with no functionality, but they add some nice contrast to the case's look. These can either be:
+	- 3D printed using the STL files (its at 1.5mm thickness).
 	- Or use the DXF files to have this laser-cut at an even thinner material like brass/aluminum/styrene sheet.
 	- even some colored sticker paper could work.
 
-	<img width="200" alt="z_GITHUB WIP PHOTOS_a parts options - strips" src="https://github.com/user-attachments/assets/6e936357-c3f2-4eab-888d-4922647197e0" />
+	<img width="200" alt="a_parts_options_strips" src="doc%20images/a_parts_options_strips.jpg" />
 
 	My build used a 0.5mm thick styrene sheet i cut to shape.
 The thinner the material, the more recessed the strips will look on
@@ -177,14 +180,14 @@ the case. Used thin double sided tape to slap them on the case.
 	- Switch plate (left and right) without encoder
 	- Switch plate (left and right) with encoder
 
-	<img width="200" alt="6 - switch plate choices" src="https://github.com/user-attachments/assets/a2e08f7f-119d-441c-a1a3-90c74a547147" />
+	<img width="200" alt="a_parts_options_switch_plate" src="doc%20images/a_parts_options_switch_plate.jpg" />
 
 ### b. Sanding and painting (optional)
 
 The case and switch plate (left and right halves) were all printed on budget PLA filament, so layer lines are very visible. Here’s how i reduced the lines:
 
-<img width="200" alt="13 - case sandpainting work" src="https://github.com/user-attachments/assets/3c4b6426-03ae-45f6-860e-dd5e8aff824c" />
-<img width="200" alt="z_GITHUB WIP PHOTOS_b sanding" src="https://github.com/user-attachments/assets/2b30a016-3d10-4a0c-bb6b-87cf9375e945" />
+<img width="200" alt="b_sanding_a" src="doc%20images/b_sanding_a.jpg" />
+<img width="200" alt="b_sanding_b" src="doc%20images/b_sanding_b.jpg" />
 
 1. Sanded the case surfaces gradually with:
     - 200 → 600 → 1500 → 8000 grit.
@@ -205,7 +208,7 @@ Insert the M2 hex standoffs into all designated mounting points in the case body
 - **Bottom**: 6 mounting points for bottom plate.
 - **Inside**: 2 mounting points for the MCU tray.  
 
-  <img width="200" alt="z_GITHUB WIP PHOTOS_c standoffs" src="https://github.com/user-attachments/assets/21d06a43-6e8b-4a47-ac8e-0f794472f2b0" />
+<img width="200" alt="c_standoffs" src="doc%20images/c_standoffs.jpg" />
 
 If the m2 standoff doesn’t fit into the mounting holes easily, press it down very gently with a hot solder iron tip. It’ll heat up in a few seconds and will gradually slide in, melting the plastic around it, which conveniently acts as the "glue" too.
 
@@ -218,20 +221,20 @@ I suggest gluing all switches to the switch plate. For each switch I applied:
 - a very small dab of superglue on just the **2** of the 4 sides of each switch.
 - glue the two sides of the switch that are bare, not the sides with the top-housing's clips. 
 
-<img width="200" alt="z_GITHUB WIP PHOTOS_d gluing switches" src="https://github.com/user-attachments/assets/229b9036-bc72-4ea4-9477-c7ca119a8f26" />
-<img width="200" alt="z_GITHUB WIP PHOTOS_d gluing switches_screwdriver sample" src="https://github.com/user-attachments/assets/daf121a7-b17b-4fd9-81aa-62c7a2cfeb7b" />
+<img width="200" alt="d_gluing_switches_superglue" src="doc%20images/d_gluing_switches_superglue.jpg" />
 
-| 💡 **“How to replace a superglued switch?”** |
-| :--- |
-If you need to replace a superglued switch with a new switch, you can surprisingly pop it out from the switch plate with some ease using the tip of a screwdriver and a hammer. 
-	1. Set the switch plate upside down.
-	2. Put the tip of the screwdriver on the butt of the switch.
-	3. Place one hand on screwdriver’s handle, and other hand on hammer.
-	4. Give the screwdriver’s handle/butt a quick thump with the hammer. 
+💡 **“How to replace a superglued switch?”**
+
+If you need to replace an old superglued switch with a new switch, you can surprisingly pop it out from the switch plate with some ease using the tip of a screwdriver and a hammer.
+
+1. Set the switch plate upside down.
+2. Put the tip of the screwdriver on the butt of the switch.
+3. Place one hand on screwdriver’s handle, and other hand on hammer.
+4. Give the back handle of the screwdriver a quick thump with the hammer. 
 	
-	The downward force should immediately pop the old switch's glued sides right off. 
-	A very janky process to "hotswap" just a single switch, but it does work. See sample photos above from an old build.  
+The downward force should immediately pop the old switch's glued sides right off. It's a very janky way to "hotswap" just a single switch, but it works. So its also best to use a spare amount of superglue on the switches so its easier to pop it off in the future. See sample photo below from an old build of mine:  
 
+<img width="200" alt="d_gluing_switches_screwdriver" src="doc%20images/d_gluing_switches_screwdriver.jpg" />
 
 ### e. Soldering MCU and TRRS jack
 
@@ -247,13 +250,13 @@ If you need to replace a superglued switch with a new switch, you can surprising
 
 *The right angle pin headers isn’t a required step since you can just directly solder your wires onto the mcu, but highly recommended as a nice QOL. Plug/unplug any of your wires from the mcu without needing to resolder again.
 
-<img width="200" alt="z_GITHUB WIP PHOTOS_e mcu tray prep 1" src="https://github.com/user-attachments/assets/8c8f62ec-4e0f-4966-a22e-b0dfbd785fd7" />
-<img width="200" alt="z_GITHUB WIP PHOTOS_e mcu tray prep 2" src="https://github.com/user-attachments/assets/fb9c21da-ad6b-4aba-a2d1-c49c4a79a79b" />
-<img width="200" alt="z_GITHUB WIP PHOTOS_e mcu tray prep 3" src="https://github.com/user-attachments/assets/1ba1eb50-ad92-4058-9393-cfa6b95fd048" />
+<img width="200" alt="e_mcu_tray_prep_1" src="doc%20images/e_mcu_tray_prep_1.jpg" />
+<img width="200" alt="e_mcu_tray_prep_2" src="doc%20images/e_mcu_tray_prep_2.jpg" />
+<img width="200" alt="e_mcu_tray_prep_3" src="doc%20images/e_mcu_tray_prep_3.jpg" />
 
 | 💡 **Tip: Test fit the mcu tray in the case** |
 | :--- |
-| Test fit the tray in the case, and plug in some female dupont wires on the male headers. If the area near the wall feels a little tight for your fingers to plug/unplug the 90degree plugged wires, you can use a tweezer instead to gently insert the dupont wires. Or you can bend the headers to a ~45 degree angle with a plier to get more room. Just make sure you don’t bend the right-angle headers aggressively as it might peel off the soldered mcu pads. | 
+| Mount the tray on the case with two M2 screws, and test plug some female dupont wires on the male headers. If the area especially near the case walls feels a little tight for your fingers to plug/unplug the wires, you can use a tweezer instead to gently insert the dupont wires. Or you can bend the headers from 90° to ~45° angle with a plier to get more headroom. Just make sure you don’t bend the right-angle headers aggressively as it might peel off the soldered mcu pads. | 
 
 ### f. Wiring the columns and rows with a detachable matrix
 
@@ -265,14 +268,14 @@ It doesn’t make the switches traditionally "hotswappable" (since we glued them
 	- reuse the wiring in other builds with a similar layout, or
 	- replace the switches and/or switch plate easily without having to resolder the wiring matrix again. 
 
-<img width="200" height="250" alt="Tofu Dactyl v2 Detachable matrix clip_12fps compression 18" src="https://github.com/user-attachments/assets/b22bff9a-bf21-4119-9ab5-a3366baff884" />
+<img width="200" alt="f_wiring1_detachedmatrixgif" src="doc%20images/f_wiring1_detachedmatrixgif.gif" />
 
 #### 1. Kailh choc hotswap socket prepping:
 
 - Mount the hotswap sockets onto the switches.
 - Bend the socket's silver pads upward with a tweezer. 
 
-<img width="200" alt="z_GITHUB WIP PHOTOS_f wiring a prep socket" src="https://github.com/user-attachments/assets/fb2aca0f-ad3e-4e45-9b06-8193fca89b40" />
+<img width="200" alt="f_wiring2_socketprep" src="doc%20images/f_wiring2_socketprep.jpg" />
 
 #### 2. Wiring the columns and rows:
 
@@ -280,7 +283,7 @@ It doesn’t make the switches traditionally "hotswappable" (since we glued them
 - Bend the silver pad back down to "clamp" the wires in place, then solder.
 - The resulted wiring would look like this:
 
-<img width="200" alt="PXL_20261106_184225931 PORTRAIT ORIGINAL" src="https://github.com/user-attachments/assets/164c94c9-90a7-4bbe-9374-7e4e68aa071f" />
+<img width="200" alt="f_wiring3_colrow" src="doc%20images/f_wiring3_colrow.jpg" />
 
 > [!Note]
 > When soldering onto the hotswap socket silver pads, just make sure not to add too much solder that it seeps into the hole where the switch legs lie in. There's enough space to not get close to the switch legs. 
@@ -293,7 +296,7 @@ It doesn’t make the switches traditionally "hotswappable" (since we glued them
 - Solder the bare strip-end of the wires to all columns and rows in the switch plate.
 	- In my case its total 11 wires = 6 columns (the yellow-colored wires) and 5 rows (the blue-colored wires):
 
-<img width="200" alt="z_GITHUB WIP PHOTOS_f 2" src="https://github.com/user-attachments/assets/40d91d4a-6d7c-46f2-85b8-1ee34defee91" />
+<img width="200" alt="f_wiring4_colrowcont" src="doc%20images/f_wiring4_colrowcont.jpg" />
 
 - Then on the other end of these wires are the female dupont connectors:
 	- Remove them from their 1p dupont shell by gently bending the plastic clamp upward w/ a tweezer or x-acto knife.
@@ -303,7 +306,7 @@ It doesn’t make the switches traditionally "hotswappable" (since we glued them
 	- they plug in pretty easily, and if you make a mistake you can take the connector out again anytime by bending the plastic clamp.  
 	- **Note**: 1 of the 12 holes in the shell will be empty since we have only 11 wires.
 
-<img width="200" alt="z_GITHUB WIP PHOTOS_f 3" src="https://github.com/user-attachments/assets/5eeedcf8-dba8-46ac-a659-6db2970f2dbe" />
+<img width="200" alt="f_wiring5_12pshell" src="doc%20images/f_wiring5_12pshell.jpg" />
 
 > 💡Tip: i labeled the housing with a permanent marker to remind me which wire hole is column 0, row 0 and so on.  
 
@@ -315,14 +318,14 @@ The endresult would look something like this, where we have just **three main "p
 - the OLED screen's plugs
 - the encoder's plugs
 
-<img width="300" alt="PXL_20261130_143915238 PORTRAIT-2" src="https://github.com/user-attachments/assets/3ada3cfb-ed56-4f94-a0fd-75be1e2e71b8" />
+<img width="200" alt="f_wiring6_3mainplugs" src="doc%20images/f_wiring6_3mainplugs.jpg" />
 
-You can definitely experiment with the connectors, like say, combine everything into a single big 24p housing shell, or use alternative connectors like **JST PH/ZH** etc. I just had tons of spare dupont wires and heatshrinks at the time so i went with that.   
+You can definitely experiment with the connectors and not follow what I did. Like say, combine everything instead into a single big 24p housing shell, or use alternative connectors like **JST PH/ZH** etc. I just had tons of spare dupont wires and heatshrinks lying around so i went with that.   
 
-Finally repeat the same 12p housing process, but for the MCU side this time:
+Finally, repeat the same 12p housing process but on the MCU-side this time:
 
-<img width="200" alt="z_GITHUB WIP PHOTOS_f 5" src="https://github.com/user-attachments/assets/a96768f3-df4f-4ada-893c-b62a246d732a" />
-<img width="200" alt="z_GITHUB WIP PHOTOS_f 4" src="https://github.com/user-attachments/assets/b02cb872-a0c9-436d-82ad-216bf77f8379" />
+<img width="200" alt="f_wiring7_mcuside" src="doc%20images/f_wiring7_mcuside.jpg" />
+<img width="200" alt="f_wiring8_mcuside" src="doc%20images/f_wiring8_mcuside.jpg" />
 
 I used ~15-20cm length dupont wires again, where:
 - **one end** = male dupont connectors this time
@@ -338,16 +341,13 @@ I used ~15-20cm length dupont wires again, where:
 
 At this point its best to do a quick test if the switch plate fits into the case with a screwed-on bottom plate.
 
-<img width="200" alt="z_GITHUB WIP PHOTOS_f 6" src="https://github.com/user-attachments/assets/5188b095-fa7a-4e79-9fc0-02008c7a3493" />
+<img width="200" alt="f_wiring9_testfit" src="doc%20images/f_wiring9_testfit.jpg" />
 
-Check that there's no out of place wires that could bulge out the bottom plate. You may need to experiment and rearrange the wires around. The dupont wires are sturdier than they look; you can really bend them around until it holds the angle you want.   
+Check that there's no out of place wires that could bulge out the bottom plate. You may need to experiment with some cable management and rearrange the wires around. These stranded wires are sturdier than they look; you can really bend them around until it holds the angle you need.   
 
 > 💡Tip: use cable ties to cable manage all the combined wires.
 
 ### g. Mounting the OLEDs and encoders
-
-<img width="200" alt="z_GITHUB WIP PHOTOS_g encoder wip" src="https://github.com/user-attachments/assets/2a9a2da3-2ad6-44c4-9093-3a4ae0c4c19b" />
-<img width="200" alt="z_GITHUB WIP PHOTOS_g oled wip" src="https://github.com/user-attachments/assets/ebbd6719-f9d8-4dc6-b8cc-880c2348444f" />
 
 **Encoder:**
 EC11 or EC12 encoders work just fine, recommended 15-20mm in height so its not too short. 
@@ -355,16 +355,19 @@ EC11 or EC12 encoders work just fine, recommended 15-20mm in height so its not t
 2. Solder the ends of your copper wire into said hooks.
 3. Hotglue/superglue the encoder into the designated mounting area.   
 
-<img width="200" alt="Tofu Dactyl v2 Encoder test gif_12fps w compression12_freeconvert com" src="https://github.com/user-attachments/assets/d4ac3b10-4613-482e-b5ac-7f4e7d410204" />
+<img width="200" alt="g_encoder_wip" src="doc%20images/g_encoder_wip.jpg" />
+<img width="200" alt="g_encoder_gifsample" src="doc%20images/g_encoder_gifsample.gif" />
 
 > ⚠️ if you won't use encoders, use the non-encoder version of the switchplate STL. 
 
 **OLED display:**
 1. Solder the same right-angle male pin headers used for the mcu for the displays (optional but again highly recommended).
 2. Hotglue the oled displays into the designated mounting area.
-3. Snap the acrylic clear cover onto the switch plate. No glue needed its pretty snug. 
+3. Snap the acrylic clear cover onto the switch plate. No glue needed, its pretty snug. 
 
-	Note the oled display doesn’t sit exactly flush against the surface of the switch plate, and is more recessed. A dxf file for the clear acrylic oled cover is provided, use 1.5mm thick clear black acrylic. Alternatively you could just buy any generic 1.5mm thick clear acrylic sheet from your local hobby store and cut it to size since its a straightforward rectangle shape.
+<img width="200" alt="g_oled_wip" src="doc%20images/g_oled_wip.jpg" />
+
+The oled display doesn’t exactly sit flush against the surface of the switch plate, and looks more recessed. A dxf file for the clear acrylic oled cover is provided, use 1.5mm thick clear black acrylic. Alternatively you could just buy any generic 1.5mm thick clear acrylic sheet from your local hobby store and cut it to size since its a straightforward rectangle shape.
 
 > ⚠️ If you won't use oleds, you can 3d print the "Oled cover" STL file so it acts as the cover; use the same color filament as the switch plate's color. 
 
@@ -378,23 +381,22 @@ EC11 or EC12 encoders work just fine, recommended 15-20mm in height so its not t
 	- industrial wood glue or equivalent
 	- screw mounts 
 
+<img width="200" alt="h_palmrest" src="doc%20images/h_palmrest.jpg" />
+
 I went with just drilling three holes under the wood palmrests and bottom plate to screw in some m2 screws. 
-
-<img width="200" alt="z_GITHUB WIP PHOTOS_h palm rest focus" src="https://github.com/user-attachments/assets/a1fc3a73-1689-4a84-8760-f7ccffc2dd50" />
-
 
 ### i. Tenting (optional) 
 
 I reckon most 3rd party tenting feet could work, as long as there's enough support to handle the full weight of **both** the keyboard and your hand resting against the palmrests.
 
-<img width="200" alt="z_GITHUB WIP PHOTOS_i tenting sample" src="https://github.com/user-attachments/assets/1446b42b-7ebf-491d-80f8-e0205fedd0a0" />
+<img width="200" alt="i_tenting_sample" src="doc%20images/i_tenting_sample.jpg" />
  
 I went with 4 total pcs of generic laptop stand feet you can find in amazon/aliex. 2 on each side.
 
 ## VIAL firmware (WIP)
 I’ll share my uf2 files and source code when i get the time to clean it up. But for context I mainly based my handwiring matrix and rp2040 vial firmware on the Sofle keyboard’s firmware. 
 
-The Sofle has a very similar 4x6 layout and thumb cluster + encoders and oleds, so I didn’t have to totally create code from scratch. 
+The Sofle has a very similar 4x6 layout and thumb cluster + encoders and oleds, so I didn’t have to totally create firmware code from scratch. 
 
 ## Future
 12/2026: This is more of a personal one-off project, so I have no plans to make other variants for now (like a switch plate with a trackball/pad, use of flexi-pcbs, a wireless version with battery, or other layouts besides 4x6 etc). 
