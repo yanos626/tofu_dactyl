@@ -2,9 +2,8 @@
 
 3d model files and build guide for the “Tofu Dactyl” style split ergonomic keyboard
 
-<img width="300" alt="2 - second shot - wood palm rest b  alt" src="https://github.com/user-attachments/assets/54177dd3-2097-40f0-bd69-0532c32430cb" />
-
-<img width="300" alt="1 - Cover shot 3parter a - no title" src="https://github.com/user-attachments/assets/6dbe602c-1ac4-4ca7-bc72-b08c73bbaa33" />
+<img width="300" alt="0_cover_shot_w_title" src="doc%20images/0_cover_shot_w_title.jpg" />
+<img width="300" alt="0_cover_shot_w_wood_palmrest" src="doc%20images/0_cover_shot_w_wood_palmrest.jpg" />
 
 Youtube typing test with numbers and symbols, QWERTY layout:
 
@@ -20,7 +19,7 @@ A 3d-printed handwired split keyboard design, inspired by:
 Meant to be used with palm rests, but a no palm-rest version is included. Compatible with low-profile Choc v1 & Choc v2 switches, and low-profile keycaps. The switch plate is mx-spaced. Rotary knobs and oled displays optional. 
 
 > [!Note]
-> Not compatible with standard MX switches, since any tall MX keycaps will collide with each other due to the curved switch plate.
+> Not compatible with standard MX switches. Any tall MX keycaps will collide with each other due to the curved nature of the switch plate.
 
 
 #### Changelog: 
@@ -31,18 +30,18 @@ Meant to be used with palm rests, but a no palm-rest version is included. Compat
 - Separated switch plate from case body for easier handwiring and doing two-tone case colors
 - Added separate accent strips
 - Revised the overall design again in Fusion 360 for a more polished look
-- Sticked with MX-spaced switch plate
-- Provided full 3D model files this time (STL, STEP, DXF) + handwiring guide
+- Sticked with MX-spacing switch plate; no choc-spacing version for now.
+- Provided full 3D model files this time (STL, STEP, DXF) + handwiring guide here.
 
 </details>
 
 <details>
 <summary>6/14/2026: v1 finished (old)</summary>
 
-- Made first version using Fusion 360 and Cosmos Generator Pro
-- Switch plate and case body are one singular 3D model; less easy to handwire in
-- Modeled the firmware mainly after the Sofle’s similar layout
-- Incomplete 3D files provided; manually cut acrylic bottom plate
+- Made first version using Fusion 360 and Cosmos Generator Pro.
+- Switch plate and case body are one singular 3D model; less easy to handwire.
+- Modeled the firmware mainly after the Sofle’s similar layout.
+- Incomplete 3D files provided; manually had to cut an acrylic bottom plate.
 - I wouldn’t recommend v1 anymore, but you can check out the files in [Printables](https://www.printables.com/model/1752933-tofu-dactyl-v1-split-keyboard-case).
 
 </details>
@@ -121,7 +120,7 @@ Prior experience with handwired keyboards is recommended. If it’s your first t
 
 | 💡 **"Can I CNC machine the case?"** |
 | :--- |
-| I’ve only 3D-printed my keyboard builds, so this is uncharted territory for me. Seems technically possible, but you'll likely need to adjust the model’s clearances and make sure the metal won’t short any of your wiring. I’d suggest doing CNC for the simpler parts first, like the accent strips or just the bottom plate. |
+| I’ve only 3D-printed my keyboard builds, so this is uncharted territory for me. Seems technically possible, but you'll likely need to adjust the case model’s clearances and make sure the metal won’t short any of your wiring. I’d suggest doing CNC for the simpler parts first, like the accent strips or just the bottom plate + add insulation. |
 
 #### 	Table of Contents:
 
@@ -137,7 +136,7 @@ Prior experience with handwired keyboards is recommended. If it’s your first t
 
 ### a. Parts selection and 3d-printing
 
-The 3D models are provided in STEP, STL, and some in DXF format. Note the STEP file shows only the left-side parts, but you’ll just need to mirror all of them in your CAD software to generate the right-sided parts.
+The 3D models are provided in STEP, STL, and some in DXF format. Note the STEP file shows only the left-side parts. You’ll just need to mirror all of them in your CAD software to generate the right-side parts.
 
 #### Some part options:
 - **Bottom Plate options:** 3D printed using the provided STL files, or have it laser-cut using the DXF files. Bottom plate has 3 variants:
@@ -145,22 +144,22 @@ The 3D models are provided in STEP, STL, and some in DXF format. Note the STEP f
 	- bottom plate (left and right) w/ 6.5cm depth palm rest
 	- bottom plate (left and right) w/ 8.0cm depth palm rest 
 
-<img width="200" alt="5 - bottom plate choices alt w label" src="https://github.com/user-attachments/assets/5bfa4d8e-332f-4f9d-8337-dc2fb56e5e61" />
-<img width="200" alt="17 - rest vs no rest" src="https://github.com/user-attachments/assets/3b671f4a-19a3-4561-8df2-d062de165020" />
+<img width="200" alt="a_parts_options_bottom_plate" src="doc%20images/a_parts_options_bottom_plate.jpg" />
 
-My build used the bottom plate w/ the 6.5cm deep palm rest since i got small hands, but if you have longer hands go with the 8.0cm deep version, which is also the standard depth for most pre-made palm rests. 
+My build used the bottom plate w/ the 6.5cm deep palm rest since i got small hands, but if you have longer hands go with the 8.0cm deep version, which seems to be the standard depth most pre-made keyboard palmrests use. I also went with a laser cut clear acrylic bottom plate that's 2mm thick. You could do 3mm thick if you want a heavier-feeling build. 
 
-I also went with a laser cut clear acrylic bottom plate that's 2mm thick. You could do 3mm thick if you want a heavier-feeling build. 
-
+<img width="200" alt="a_parts_options_rest_vs_norest" src="doc%20images/a_parts_options_rest_vs_norest.jpg" />
 
 > [!Note]
-> If using the no-palmrest version, note the case's front lip might rub against your hand, especially when you reach for the toprow and you don't hover-type as much, or got small hands like me (see comparison pic above). 
+> If you choose the no-palmrest version, note the case's front lip might rub against your hand, especially when you reach for the toprow and you don't hover-type as much, or got small hands like me (see comparison pic above). 
 
 - **Palm rest options**: 3D printed STL file included. Variants are:
 	- Palm rest (left and right) at 6.5cm depth
 	- Palm rest (left and right) at 8.0cm depth
 	
-	Alternatively you can use any 3rd party split palmrests you prefer as long as it matches the dimensions of the stl file. I went with a standard 65% keyboard palm rest that I cut in half with a mini handsaw.  
+	Alternatively you can use any 3rd-party split palmrests you prefer as long as it has similar dimensions as the stl file. I went with a standard 65% keyboard wood palm rest that I cut in half with a mini handsaw:
+
+
 
 - **OLED cover:** DXF file provided to get this cut in clear acrylic at 1.5mm thickness. if you won’t be adding oled displays, you can cover up the switch plate using the OLED cover STL file.
 - **Accent strips (optional):** Optional as these are purely cosmetic and has no functionality, but they add some nice contrast to the case look. These can either be:
@@ -306,7 +305,7 @@ It doesn’t make the switches traditionally "hotswappable" (since we glued them
 
 <img width="200" alt="z_GITHUB WIP PHOTOS_f 3" src="https://github.com/user-attachments/assets/5eeedcf8-dba8-46ac-a659-6db2970f2dbe" />
 
-> 💡Tip: i labeled the housing with a permanent marker to remind me which wire hole is column 0, row 0 etc.  
+> 💡Tip: i labeled the housing with a permanent marker to remind me which wire hole is column 0, row 0 and so on.  
 
 
 As for the OLED / Encoders, I used smaller 4p dupont housing shells.
