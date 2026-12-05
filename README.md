@@ -12,7 +12,7 @@ Youtube typing test with numbers and symbols, QWERTY layout:
 
 ## Overview
 
-A 3d-printed handwired split keyboard design, inspired by: 
+A 3d-printed, 56-keys, handwired split keyboard design, inspired by: 
 - mech keyboards w/ minimalist designs like the KBDfans Tofu, Qwertykeys Neo, and Qi65. 
 - split keyboards w/ curved keywell shapes like the Glove80 and various dactyl variants.
 
